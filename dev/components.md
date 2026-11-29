@@ -6,7 +6,7 @@
 组件是在 ClassIsland 主界面上显示信息的单元，若干个组件可以组成 ClassIsland 主界面上显示的内容。您可以通过开发组件的方式，丰富 ClassIsland 的主界面。
 
 > [!NOTE]
-> 这篇文章主要讲述如何开发组件。如果您只是要调整主界面组件的普通用户，请参考[这篇文章](../app/basic#组件)。
+> 这篇文章主要讲述如何开发组件。如果您只是要调整主界面组件的普通用户，请参考[这篇文章](https://github.com/Ansoukin/ClassFabric/wiki/app/basic.md#组件)。
 
 ## 定义组件
 
@@ -53,7 +53,7 @@ public partial class MyComponent : ComponentBase
 
 上面的代码声明了组件的 GUID 和名称。在加载组件配置时，会通过 GUID 进行识别。组件名称会在组件设置页面中显示。
 
-您也可以通过修改 `ComponentInfo` 属性，为您的组件指定图标和描述，它们会在组件设置页面中显示。其中图标参数接受一个[图标表达式](ui/iconexpr)。例如：
+您也可以通过修改 `ComponentInfo` 属性，为您的组件指定图标和描述，它们会在组件设置页面中显示。其中图标参数接受一个[图标表达式](https://github.com/Ansoukin/ClassFabric/wiki/dev/ui/iconexpr.md)。例如：
 
 ```csharp hl_lines="4-5"
 [ComponentInfo(

@@ -1,4 +1,4 @@
-![Banner](image/README/DevBannerMain.webp)
+![Banner](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/image/README/DevBannerMain.webp)
 
 欢迎来到 ClassIsland 开发文档，这里包含了进行 ClassIsland 开发的技术细节。“无限可能，因你而在”——ClassIsland 及其相关生态正是由无数像您这样的开发者共同构建起来的，欢迎您以您喜欢的形式为 ClassIsland 本体或生态做出贡献！
 
@@ -27,15 +27,15 @@ ClassIsland 使用了如下技术栈。在参与 ClassIsland 开发或为 ClassI
 
 您可以通过以下方法来不同程度地扩展 ClassIsland 的功能。
 
-- **[与 ClassIsland 跨进程联动](ipc/README)：** 您可以通过跨进程通信技术，从其它进程访问 ClassIsland 的数据（如当前课表、当前上课科目等等），以及调用 ClassIsland 的功能。
-- **[开发 ClassIsland 插件](plugins/README)：** 您可以通过插件，轻松地扩展 ClassIsland 的功能，比如添加自定义组件、显示自定义提醒等等。同时也可以与跨进程联动配合，从其他进程调用插件功能。
+- **[与 ClassIsland 跨进程联动](https://github.com/Ansoukin/ClassFabric/wiki/dev/ipc/README.md)：** 您可以通过跨进程通信技术，从其它进程访问 ClassIsland 的数据（如当前课表、当前上课科目等等），以及调用 ClassIsland 的功能。
+- **[开发 ClassIsland 插件](https://github.com/Ansoukin/ClassFabric/wiki/dev/plugins/README.md)：** 您可以通过插件，轻松地扩展 ClassIsland 的功能，比如添加自定义组件、显示自定义提醒等等。同时也可以与跨进程联动配合，从其他进程调用插件功能。
 - **修改 ClassIsland 本体：** 如果上面的方法不能满足您的需求，您也可以通过修改 ClassIsland 本体来实现更高程度的自定义。您也可以向 ClassIsland 代码仓库发起 PR，将您的更改合并到主分支上。
 
 ## 开始
 
-- [配置 ClassIsland **本体**开发环境](get-started/development)
-- [配置 ClassIsland **插件**开发环境](get-started/development-plugins)
-- [了解有关 ClassIsland 开发的基础知识](basics/README)
+- [配置 ClassIsland **本体**开发环境](https://github.com/Ansoukin/ClassFabric/wiki/dev/get-started/development.md)
+- [配置 ClassIsland **插件**开发环境](https://github.com/Ansoukin/ClassFabric/wiki/dev/get-started/development-plugins.md)
+- [了解有关 ClassIsland 开发的基础知识](https://github.com/Ansoukin/ClassFabric/wiki/dev/basics/README.md)
 
 ## 调试菜单
 
@@ -53,29 +53,29 @@ ClassIsland 使用了如下技术栈。在参与 ClassIsland 开发或为 ClassI
 本章节包含以下内容：
 
 - **开始**
-    - [配置 ClassIsland **本体**开发环境](get-started/development)
-    - [配置 ClassIsland **插件**开发环境](get-started/development-plugins)
-- [**基础知识**](basics/README)
-    - [依赖注入](basics/dependency-injection)
-    - [记录日志](basics/logging)
-- [**插件**](plugins/README)
-    - [开始编写插件](plugins/create-project)
-    - [插件基础知识](plugins/basics)
-    - [插件入口类](plugins/plugin-base)
-    - [插件依赖](plugins/dependency)
-    - [发布插件](plugins/publishing)
-- [**UI**](ui/README)
-    - [图标表达式](ui/iconexpr)
+    - [配置 ClassIsland **本体**开发环境](https://github.com/Ansoukin/ClassFabric/wiki/dev/get-started/development.md)
+    - [配置 ClassIsland **插件**开发环境](https://github.com/Ansoukin/ClassFabric/wiki/dev/get-started/development-plugins.md)
+- [**基础知识**](https://github.com/Ansoukin/ClassFabric/wiki/dev/basics/README.md)
+    - [依赖注入](https://github.com/Ansoukin/ClassFabric/wiki/dev/basics/dependency-injection.md)
+    - [记录日志](https://github.com/Ansoukin/ClassFabric/wiki/dev/basics/logging.md)
+- [**插件**](https://github.com/Ansoukin/ClassFabric/wiki/dev/plugins/README.md)
+    - [开始编写插件](https://github.com/Ansoukin/ClassFabric/wiki/dev/plugins/create-project.md)
+    - [插件基础知识](https://github.com/Ansoukin/ClassFabric/wiki/dev/plugins/basics.md)
+    - [插件入口类](https://github.com/Ansoukin/ClassFabric/wiki/dev/plugins/plugin-base.md)
+    - [插件依赖](https://github.com/Ansoukin/ClassFabric/wiki/dev/plugins/dependency.md)
+    - [发布插件](https://github.com/Ansoukin/ClassFabric/wiki/dev/plugins/publishing.md)
+- [**UI**](https://github.com/Ansoukin/ClassFabric/wiki/dev/ui/README.md)
+    - [图标表达式](https://github.com/Ansoukin/ClassFabric/wiki/dev/ui/iconexpr.md)
     - 内置控件
-- [事件](events)
-- [Uri 导航](uri-navigation)
-- [组件](components)
-- [提醒](notifications/index)
+- [事件](https://github.com/Ansoukin/ClassFabric/wiki/dev/events.md)
+- [Uri 导航](https://github.com/Ansoukin/ClassFabric/wiki/dev/uri-navigation.md)
+- [组件](https://github.com/Ansoukin/ClassFabric/wiki/dev/components.md)
+- [提醒](https://github.com/Ansoukin/ClassFabric/wiki/dev/notifications/index.md)
 - 扩展菜单
-- [设置页面](settings-page)
+- [设置页面](https://github.com/Ansoukin/ClassFabric/wiki/dev/settings-page.md)
 - 档案
     - 档案附加设置
-- [**跨进程通信**](ipc/README)
-    - [使用 IPC](ipc/ipc)
-    - [IPC 参考](ipc/reference)
+- [**跨进程通信**](https://github.com/Ansoukin/ClassFabric/wiki/dev/ipc/README.md)
+    - [使用 IPC](https://github.com/Ansoukin/ClassFabric/wiki/dev/ipc/ipc.md)
+    - [IPC 参考](https://github.com/Ansoukin/ClassFabric/wiki/dev/ipc/reference.md)
 - [API 参考](https://api.docs.classisland.tech/)

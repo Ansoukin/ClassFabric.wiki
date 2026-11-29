@@ -35,9 +35,9 @@ Compress-Archive -Path "（你的插件编译输出目录，如 E:\xxx\MyPlugin\
 2. 在 ClassIsland 中打开[【应用设置】->【插件】](classisland://app/settings/classisland.plugins)。
 3. 选择要打包的插件，点击插件详细界面的【更多选项…（右上角三个点）】，点击【打包插件…】
 
-    ![1722514478099](image/publishing/1722514478099.png)
+    ![1722514478099](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/plugins/image/publishing/1722514478099.png)
 
-    ![1722514515956](image/publishing/1722514515956.png)
+    ![1722514515956](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/plugins/image/publishing/1722514515956.png)
 
 4. 选择保存插件包的位置。
 5. 打包完成。

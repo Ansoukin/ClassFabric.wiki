@@ -69,7 +69,7 @@ public class Plugin : PluginBase
 }
 ```
 
-初始化方法传入了主机构造时所需的相关参数，注册[组件](../components)、提醒提供方、服务等操作需要在这个方法完成。下面的代码会在初始化时注册一个名为 `ExampleSettingsPage` 的设置页面，和一个名为 `ExampleCompent` 的组件。
+初始化方法传入了主机构造时所需的相关参数，注册[组件](https://github.com/Ansoukin/ClassFabric/wiki/dev/components.md)、提醒提供方、服务等操作需要在这个方法完成。下面的代码会在初始化时注册一个名为 `ExampleSettingsPage` 的设置页面，和一个名为 `ExampleCompent` 的组件。
 
 ```cs title="Plugin.cs" hl_lines="11-12"
 / ...
@@ -89,10 +89,10 @@ public class Plugin : PluginBase
 }
 ```
 
-您也可以在此方法向主机注册服务，详细见[依赖注入](../basics/dependency-injection#注册服务)文章。
+您也可以在此方法向主机注册服务，详细见[依赖注入](https://github.com/Ansoukin/ClassFabric/wiki/dev/basics/dependency-injection.md#注册服务)文章。
 
 > [!NOTE]
-> 有些注册操作需要在主机启动后进行，由于初始化方法在主机启动前执行，所以可以通过订阅[`AppBase.AppStarted`](../events#应用启动完成-appstarted)事件，在应用启动完成后进行注册。
+> 有些注册操作需要在主机启动后进行，由于初始化方法在主机启动前执行，所以可以通过订阅[`AppBase.AppStarted`](https://github.com/Ansoukin/ClassFabric/wiki/dev/events.md#应用启动完成-appstarted)事件，在应用启动完成后进行注册。
 
 ## 获取插件信息
 

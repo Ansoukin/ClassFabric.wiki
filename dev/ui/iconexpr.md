@@ -1,6 +1,6 @@
 # 图标表达式
 
-图标表达式是一种用于以字符串简单地表示用于 `IconControl` 的 `IconSource` 派生的图标源的表达式，可以在[组件](../components)信息、应用设置项目等的图标属性中使用。
+图标表达式是一种用于以字符串简单地表示用于 `IconControl` 的 `IconSource` 派生的图标源的表达式，可以在[组件](https://github.com/Ansoukin/ClassFabric/wiki/dev/components.md)信息、应用设置项目等的图标属性中使用。
 
 > [!note]
 > 本文章的用法示例的代码文本均为在 C# 字符串中的写法，即使用反斜杠 `\` 转义特殊字符。如果您在其它语言中使用图标表达式，需要根据语言的语法规则转义特殊字符。

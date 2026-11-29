@@ -11,7 +11,7 @@ graph LR
 
 您可以进入这些元素的编辑页面，在【更多设置】一栏中编辑相关的设置，例如下图：
 
-![1726367343980](image/attached-settings/1726367343980.png)
+![1726367343980](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/profile/image/attached-settings/1726367343980.png)
 
 上图在时间表的一个时间点上启用了上课提醒设置的附加设置，这样在这个时间点时，会无视在【提醒】的全局设置，使用这里的上课提醒设置。
 
@@ -31,14 +31,14 @@ graph LR
 
 您可以点击附加设置节点上的【插件按此设置的继承情况…】按钮来查看并调整此处设置的覆盖和继承关系。
 
-![1726367740073](image/attached-settings/1726367740073.png)
+![1726367740073](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/profile/image/attached-settings/1726367740073.png)
 
 您也可以在选中课表后，点击【详细看板…】查看这个课表所有时间点的附加设置启用和覆盖状态，并便利地编辑各个节点上的设置。
 
-![1726322916008](image/attached-settings/advanced/1726322916008.png)
+![1726322916008](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/profile/image/attached-settings/advanced/1726322916008.png)
 
 您也可以在一些支持的全局设置界面处，查看并调整对应的附加设置对全局设置的覆盖情况。
 
-![1726368035540](image/attached-settings/1726368035540.png)
+![1726368035540](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/profile/image/attached-settings/1726368035540.png)
 
-![1726368211860](image/attached-settings/1726368211860.png)
+![1726368211860](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/profile/image/attached-settings/1726368211860.png)

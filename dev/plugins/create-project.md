@@ -4,7 +4,7 @@
 
 ## 设置开发环境
 
-在开始之前，您需要按照[设置 ClassIsland 插件开发环境](../get-started/development-plugins)的指引设置插件开发环境。
+在开始之前，您需要按照[设置 ClassIsland 插件开发环境](https://github.com/Ansoukin/ClassFabric/wiki/dev/get-started/development-plugins.md)的指引设置插件开发环境。
 
 ## 创建项目
 
@@ -18,7 +18,7 @@
 
 2. 在 JetBrains Rider 或其它支持的编辑器中中选择此模板创建项目
 
-    ![在 JetBrains Rider 中创建](image/create-project/image.png)
+    ![在 JetBrains Rider 中创建](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/plugins/image/create-project/image.png)
 
     或者在 .NET CLI 中通过以下命令行创建项目
 
@@ -30,7 +30,7 @@
     ```
 
 3. 打开并运行项目。
-    ![正在运行的项目](image/create-project/image-2.png)
+    ![正在运行的项目](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/plugins/image/create-project/image-2.png)
 
 🎉恭喜！您成功创建了您的第一个插件！
 

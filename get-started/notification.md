@@ -2,27 +2,27 @@
 
 ClassIsland 可以像下图这样在上下课等重要时间点发出提醒。上下课提醒功能是默认开启的，在本文我们将介绍如何自定义上下课提醒功能，如自定义课前提醒的时间和文本等。
 
-![准备上课遮罩](image/notification/image-2.png)
+![准备上课遮罩](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-2.png)
 
-![准备上课内容](image/notification/image-3.png)
+![准备上课内容](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-3.png)
 
-![下课提醒遮罩](image/notification/image.png)
+![下课提醒遮罩](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image.png)
 
-![下课提醒内容](image/notification/image-1.png)
+![下课提醒内容](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-1.png)
 
 要调整上下课设置，我们首先需要打开提醒设置页面。
 
 **👉 打开主菜单，点击【应用设置…】打开应用设置窗口。**
 
-![打开应用设置](image/notification/image-4.png)
+![打开应用设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-4.png)
 
 **👉 点击【提醒】导航项。**
 
-![打开提醒设置](image/notification/image-5.png)
+![打开提醒设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-5.png)
 
 此时我们打开了提醒设置页面。
 
-![提醒设置页面](image/notification/image-6.png)
+![提醒设置页面](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-6.png)
 
 在 ClassIsland 中，**提醒是由各个“提醒提供方”发送到主界面上的** ，正如手机上的各个应用向您发送通知那样。应用的上下课提醒正是由一个名为“上下课提醒”的提醒提供方发送到主界面上的。
 
@@ -34,19 +34,19 @@ ClassIsland 内的提醒管理逻辑也类似于手机上应用的通知管理�
 
 **👉 点击选中【上下课提醒】提醒提供方选项。**
 
-![点击上下课提醒提供方选项](image/notification/image-7.png)
+![点击上下课提醒提供方选项](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-7.png)
 
 此时我们打开了上下课提醒的提醒提供方选项，右侧出现了这个提醒提供方的详细设置，我们就可以在这里调整上下课提醒有关的设置了。
 
-![提醒设置](image/notification/image-8.png)
+![提醒设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-8.png)
 
 ClassIsland 默认的课前提醒时间是一分钟，您可以根据学校实际打上课铃的时间对其进行调整。
 
 **👉 根据实际情况，按需调整课前提醒时间。**
 
-![调整课前提醒时间](image/notification/image-9.png)
+![调整课前提醒时间](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-9.png)
 
-此外，您也可以在这里准备上课提醒等提醒显示的文本。此外，这些设置都支持为特定课表、时间表、时间点或科目的课程启用特殊设置，详细请见应用帮助中的[附加设置](../app/profile/attached-settings)，在此不过多介绍。
+此外，您也可以在这里准备上课提醒等提醒显示的文本。此外，这些设置都支持为特定课表、时间表、时间点或科目的课程启用特殊设置，详细请见应用帮助中的[附加设置](https://github.com/Ansoukin/ClassFabric/wiki/app/profile/attached-settings.md)，在此不过多介绍。
 
 ## 提醒高级设置
 
@@ -58,7 +58,7 @@ ClassIsland 默认的课前提醒时间是一分钟，您可以根据学校实�
 
 **👉 点击左侧面板的【高级设置】选项卡。**
 
-![打开高级设置](image/notification/image-10.png)
+![打开高级设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-10.png)
 
 此时我们打开了全局的提醒高级设置。在这里我们可以开启或关闭某些强调效果，也可以设置这些强调效果是否默认启用。**一个强调效果只有在开启时才会生效，而“默认启用”控制了这个强调效果是否对所有提醒提供方默认启用，还是需要在对应的提醒提供方或提醒渠道单独启用。**
 
@@ -66,7 +66,7 @@ ClassIsland 默认的课前提醒时间是一分钟，您可以根据学校实�
 > **注意区分此处强调效果的“开启”与“启用”，“关闭”与“禁用”的概念**
 > 特别地，这里的“开启”和“关闭”指从根本上开关一个强调效果，就像开关一个电器的电源一样。如果一个强调效果被关闭，那么即使在其它地方设置了启用这个强调效果，它也不会被启用，就像电器没有插电不能开机一样。
 
-![提醒高级设置](image/notification/image-15.png)
+![提醒高级设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-15.png)
 
 我们可以看到这里有许多强调效果，我们简要介绍一下它们的作用，您可以根据需求自行开关和配置这些强调效果。
 
@@ -89,7 +89,7 @@ ClassIsland 默认的课前提醒时间是一分钟，您可以根据学校实�
 
 **👉 点击右侧面板的【高级设置】选项卡。**
 
-![打开提醒提供方的高级设置](image/notification/image-12.png)
+![打开提醒提供方的高级设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-12.png)
 
 此时我们打开了这个提醒提供方的提醒高级设置。
 
@@ -97,7 +97,7 @@ ClassIsland 默认的课前提醒时间是一分钟，您可以根据学校实�
 
 **👉 开启【对此提醒来源启用特殊高级设置】选项。**
 
-![启用提醒高级设置](image/notification/image-13.png)
+![启用提醒高级设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-13.png)
 
 此时此部分的高级设置就已经生效，并且会覆盖全局设置和提醒提供方要求的设置。您可以在这里根据需要自定义这个提醒提供方的提醒高级设置，达到例如“只有在上下课提醒时启用语音，而其它提醒不启用语音”的效果。
 
@@ -107,13 +107,13 @@ ClassIsland 默认的课前提醒时间是一分钟，您可以根据学校实�
 
 有时，**有的提醒提供方会按照发送的提醒类型，再细分出若干提醒渠道，** 例如上下课提醒会按照“上课提醒”、“准备上课提醒”和“下课提醒”这三个提醒类型划分出这三个提醒渠道。而我们可以更进一步地，按提醒渠道来自定义这个提醒提供方发送这一类消息时要使用的提醒高级设置。
 
-![提醒渠道](image/notification/image-14.png)
+![提醒渠道](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-14.png)
 
 要查看提醒渠道，我们要先选中一个有提醒渠道的提醒提供方，然后再展开提醒渠道列表。这里我们以上下课提醒为例讲解。
 
 **👉 点击【上下课提醒】提醒提供方选项，然后展开提醒渠道。**
 
-![展开提醒渠道](image/notification/open-notification-channels.webp)
+![展开提醒渠道](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/open-notification-channels.webp)
 
 此时我们可以看到上下课提醒的提醒渠道。我们可以选中其中的提醒渠道，然后像自定义提醒提供方那样定制这个提醒渠道的设置，比如为“下课提醒”提醒渠道启用提醒高级设置，禁用其语音功能等。
 
@@ -123,4 +123,4 @@ ClassIsland 默认的课前提醒时间是一分钟，您可以根据学校实�
 
 **🎉恭喜！您已经掌握了基本的提醒自定义的方法！**
 
-这里我们只粗浅地以上下课提醒为例介绍了提醒的有关操作方法，这些操作方法对于其它提醒提供方也是类似的。如果您想更深入地了解提醒有关的内容，可以阅读帮助文档的[提醒](../app/notifications)章节。
+这里我们只粗浅地以上下课提醒为例介绍了提醒的有关操作方法，这些操作方法对于其它提醒提供方也是类似的。如果您想更深入地了解提醒有关的内容，可以阅读帮助文档的[提醒](https://github.com/Ansoukin/ClassFabric/wiki/app/notifications.md)章节。

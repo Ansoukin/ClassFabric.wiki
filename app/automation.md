@@ -3,7 +3,7 @@
 > [!NOTE]
 > **ClassIsland 欢迎您参与完善本条目☆Kira~**
 > 
-> 欢迎正在阅读这个条目的您协助编辑本条目。编辑前请阅读[条目编辑规范](../community/contributing)，并查找相关资料。ClassIsland 祝您在本文档度过愉快的时光。
+> 欢迎正在阅读这个条目的您协助编辑本条目。编辑前请阅读[条目编辑规范](https://github.com/Ansoukin/ClassFabric/wiki/community/contributing.md)，并查找相关资料。ClassIsland 祝您在本文档度过愉快的时光。
 > 
 
 **自动化**是 ClassIsland 1.6 (Himeko) 的新增功能，旨在提供简单快捷的自动操作。
@@ -38,7 +38,7 @@
 
 **自动化流程**的**基本逻辑**是：`触发器触发自动化流程`→`检测是否满足规则集`（如有规则集）→`执行行动`（不满足规则集时行动不会执行）。
 
-![自动化设置界面](image/automation/自动化：应用设置界面.png)
+![自动化设置界面](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/automation/自动化：应用设置界面.png)
 
 ### 触发器
 
@@ -47,12 +47,12 @@
 > [!NOTE]
 > 该功能需要在 1.5.4.1 及以上版本中使用。
 
-![触发器|0x340](image/automation/触发器.png)
+![触发器|0x340](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/automation/触发器.png)
 
 
 
 - **`收到信号时`**，是指收到“[行动](#行动)”中相应的“广播信号”的事件。例如，你在其他自动化流程中设置的`广播信号：信号1`行动执行时，触发器`收到信号时：信号1`将被触发，将会执行该触发器所在的自动化流程。
-- **`调用uri时`**，在收到以下uri时触发：`classisland://app/api/automation/run/xxx`；在收到以下uri时“恢复”（需启用`恢复`功能）：`classisland://app/api/automation/revert/xxx`。（参阅[Uri导航](uri-navigation)，需要启用[【注册Url协议】](uri-navigation#注册-url-协议)选项）。
+- **`调用uri时`**，在收到以下uri时触发：`classisland://app/api/automation/run/xxx`；在收到以下uri时“恢复”（需启用`恢复`功能）：`classisland://app/api/automation/revert/xxx`。（参阅[Uri导航](https://github.com/Ansoukin/ClassFabric/wiki/app/uri-navigation.md)，需要启用[【注册Url协议】](https://github.com/Ansoukin/ClassFabric/wiki/app/uri-navigation.md#注册-url-协议)选项）。
 - **`cron`**，这是一种定时触发的触发器，即`时间触发器`。因篇幅所限，此处不再赘述，你可以自行使用搜索引擎查询有关事项和在线的格式转换器。
 - **`当应用启动时`**，是指当`ClassIsland`应用启动时（准确来说是启动完后）触发。
 - **`当应用退出时`**，是指当`ClassIsland`应用退出时（准确来说是即将退出前）触发。
@@ -60,7 +60,7 @@
 - **`规则集更新时`**，在任意规则集更新时，如焦点窗口变化、时间状态变化、主计时器启动等。
 - **`上课时`**、**`下课时`**、**`课间休息时`** 和 **`放学时`** ，即字面意思；**`当前时间状态变化时`**，即前面四种情况任意一种触发时。
 - **`特定时间点前`**，是指在**上课**或**课间休息**前的指定n秒时间触发。
-![特定时间点前|500x0](image/automation/特定时间点前.png)
+![特定时间点前|500x0](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/automation/特定时间点前.png)
 
 
 ### 规则集
@@ -92,7 +92,7 @@
 - `距离降水开始/结束还剩` ，当前降水距离结束剩余时间或距离开始剩余时间满足设定的时间时，该规则返回真。单位为min，你可以点击输入框前的那个按钮来设定是距离结束剩余时间还是距离开始剩余时间。默认为距离开始剩余时间。  
 
 
-![规则集示例](image/automation/规则集示例.png)
+![规则集示例](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/automation/规则集示例.png)
 
 
 
@@ -101,22 +101,22 @@
 **行动** (Action) 则可以定义一些操作，如更改应用设置、启动指定程序等。
 
 > [!tip] 
-> 在1.5.4.1及以上版本中，你在[【编辑档案】-【时间表】](profile/time-layout)中也可以添加【行动】。
+> 在1.5.4.1及以上版本中，你在[【编辑档案】-【时间表】](https://github.com/Ansoukin/ClassFabric/wiki/app/profile/time-layout.md)中也可以添加【行动】。
 > 
 > 部分插件会提供更多行动选项。
 
-![行动示例](image/automation/行动示例.png)
+![行动示例](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/automation/行动示例.png)
 
 - **`广播信号`**，参见 [触发器](#触发器)-收到信号时，可以发出一个应用内的广播信号，以触发其他自动化流程。
-- **`组件配置方案`**，可以修改[组件](basic#组件)的配置方案（不同的json文件）。（截至1.7.0.0版本及以前，由于设备性能不足，显示遮罩提醒时切换组件配置方案可能引发报错，可以通过在切换前设置一定的等待时长缓解该问题。）
-- **`应用主题`**，可以改变应用[主界面](basic#主界面)的主题，包括`明亮`、`黑暗`或`跟随系统`。
-- **`窗口停靠位置`**，可以改变应用[主界面](basic#主界面)的大致显示位置，如左上角、中上角、右下角等。
-- **`窗口层级`**，可以改变应用[主界面](basic#主界面)的层级为置顶或置底。
-- **`窗口向右偏移`**、**`窗口向左偏移`**、**`窗口向下偏移`**，可以修改应用[主界面](basic#主界面)的向左、向右或向下偏移程度。
+- **`组件配置方案`**，可以修改[组件](https://github.com/Ansoukin/ClassFabric/wiki/app/basic.md#组件)的配置方案（不同的json文件）。（截至1.7.0.0版本及以前，由于设备性能不足，显示遮罩提醒时切换组件配置方案可能引发报错，可以通过在切换前设置一定的等待时长缓解该问题。）
+- **`应用主题`**，可以改变应用[主界面](https://github.com/Ansoukin/ClassFabric/wiki/app/basic.md#主界面)的主题，包括`明亮`、`黑暗`或`跟随系统`。
+- **`窗口停靠位置`**，可以改变应用[主界面](https://github.com/Ansoukin/ClassFabric/wiki/app/basic.md#主界面)的大致显示位置，如左上角、中上角、右下角等。
+- **`窗口层级`**，可以改变应用[主界面](https://github.com/Ansoukin/ClassFabric/wiki/app/basic.md#主界面)的层级为置顶或置底。
+- **`窗口向右偏移`**、**`窗口向左偏移`**、**`窗口向下偏移`**，可以修改应用[主界面](https://github.com/Ansoukin/ClassFabric/wiki/app/basic.md#主界面)的向左、向右或向下偏移程度。
 - **`运行`**，是指运行应用程序、网址或cmd命令。
-- **`显示提醒`**，是指弹出应用[主界面](basic#主界面)的[提醒](notifications)，包括遮罩和正文，你可以自定义遮罩的内容和持续时长、正文的内容和持续时长（文本持续时长为0时，会无法正常提醒，若你不想显示正文内容，请把正文提醒文本设为空，正文提醒时长设为任意正数），你也可以选择是否启用遮罩和正文的语音播报（默认启用）。
+- **`显示提醒`**，是指弹出应用[主界面](https://github.com/Ansoukin/ClassFabric/wiki/app/basic.md#主界面)的[提醒](https://github.com/Ansoukin/ClassFabric/wiki/app/notifications.md)，包括遮罩和正文，你可以自定义遮罩的内容和持续时长、正文的内容和持续时长（文本持续时长为0时，会无法正常提醒，若你不想显示正文内容，请把正文提醒文本设为空，正文提醒时长设为任意正数），你也可以选择是否启用遮罩和正文的语音播报（默认启用）。
 - **`等待时长`**，用于自定义执行下一操作前的等待时间n秒。
-- **`显示天气提醒`**，是指弹出应用[主界面](basic#主界面)的天气[提醒](notifications)，你可以选择`三天天气预报`（默认）、`逐小时天气预报`或`气象预警`（若当前没有任何气象预警，“显示气象预警”的行动不会生效）。
+- **`显示天气提醒`**，是指弹出应用[主界面](https://github.com/Ansoukin/ClassFabric/wiki/app/basic.md#主界面)的天气[提醒](https://github.com/Ansoukin/ClassFabric/wiki/app/notifications.md)，你可以选择`三天天气预报`（默认）、`逐小时天气预报`或`气象预警`（若当前没有任何气象预警，“显示气象预警”的行动不会生效）。
 - **`退出ClassIsland`**，是指退出`ClassIsland`应用。
 - **`重启ClassIsland`**，是指重启`ClassIsland`应用。
 
@@ -124,7 +124,7 @@
 
 ## 触发与恢复
 
-![触发与恢复|500x0](image/automation/恢复.png)
+![触发与恢复|500x0](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/automation/恢复.png)
 
 修改应用内置设置的`行动`会创建一个 **设置叠层** (SettingsOverlay) ，以对应用设置进行临时更改，以便于多个行动的恢复。不过在临时更改期间，如果您手动修改了某个设置，那么该设置项将遵循手动的修改，不会再被恢复。
 
@@ -141,15 +141,15 @@
 
 和组件一样，您可以为自动化切换多个不同的配置文件，或者随时禁用所有或指定的自动化。
 
-![](image/automation/自动化开关和配置方案.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/automation/自动化开关和配置方案.png)
 
 您也可以来 [🏝️组件配置分享](https://github.com/ClassIsland/ClassIsland/discussions/categories/%E7%BB%84%E4%BB%B6%E9%85%8D%E7%BD%AE%E5%88%86%E4%BA%AB) 与大家分享你的自动化方案。
 
 ## 技术性细节
 
 1. 您可以拖动自动化进行排序，它们将会按照从上到下的顺序依次开始执行。行动的删除按钮也可以用鼠标拖拽，以实现对行动的排序。详见：[#645 ](https://github.com/ClassIsland/ClassIsland/issues/645)
-![拖动自动化以进行排序](image/automation/排序自动化.png)
-![排序行动|170x0](image/automation/排序行动.png)
+![拖动自动化以进行排序](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/automation/排序自动化.png)
+![排序行动|170x0](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/automation/排序行动.png)
 
 2. 设置叠层会遵循先来后到的顺序依次往上叠加。因此，如果您希望某一行动始终生效，需要对其他自动化的规则集设置排除以进行规避。
 

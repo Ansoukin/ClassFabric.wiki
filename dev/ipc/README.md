@@ -16,6 +16,6 @@ ClassIsland 的 IPC 基于命名管道，使用了[dotnetCampus.Ipc](https://git
 
 这个部分的文档分为以下几部分：
 
-- [使用 IPC](ipc)：从其它应用获取 ClassIsland 信息和调用功能。
+- [使用 IPC](https://github.com/Ansoukin/ClassFabric/wiki/dev/ipc/ipc.md)：从其它应用获取 ClassIsland 信息和调用功能。
 - [扩展 IPC 接口]()：扩展自定义的 IPC 接口以供其它应用实现更多 IPC 功能。
-- [IPC 参考](reference)：了解 IPC 中可以远程调用的服务和侦听的事件 ID。
+- [IPC 参考](https://github.com/Ansoukin/ClassFabric/wiki/dev/ipc/reference.md)：了解 IPC 中可以远程调用的服务和侦听的事件 ID。

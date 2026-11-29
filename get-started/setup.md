@@ -30,9 +30,9 @@ control /name Microsoft.System
 
 运行完命令后，系统应该会打开以下的一个界面，我们要重点关注划红圈的部分：
 
-![控制面板/系统](image/setup/image.png)
+![控制面板/系统](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image.png)
 
-![设置/系统信息 11](image/setup/image-1.png)
+![设置/系统信息 11](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-1.png)
 
 **👉 检查显示的系统要求是否符合 ClassIsland 运行所需的要求。**
 
@@ -48,11 +48,11 @@ control /name Microsoft.System
 
 **👉 点击左上角的【图标】，然后点击【关于本机】，打开【关于本机】界面。**
 
-![打开关于本机](image/setup/46654b0d97917d39eebeb2f3109fe4ed.png)
+![打开关于本机](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/46654b0d97917d39eebeb2f3109fe4ed.png)
 
 此时您应该能看到以下画面，我们要重点关注划红圈的部分：
 
-![关于本机](image/setup/image-13.png)
+![关于本机](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-13.png)
 
 **👉 检查显示的系统要求是否符合 ClassIsland 运行所需的要求。**
 
@@ -68,17 +68,17 @@ control /name Microsoft.System
 
 **👉 打开启动器，然后点击齿轮图标打开【控制中心】。**
 
-![打开启动器](image/setup/image-2.png)
+![打开启动器](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-2.png)
 
-![打开控制中心](image/setup/image-3.png)
+![打开控制中心](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-3.png)
 
 **👉 点击【系统信息】，打开系统信息页面。**
 
-![打开系统信息](image/setup/image-4.png)
+![打开系统信息](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-4.png)
 
 此时我们应该打开如图所示的页面，我们要重点关注划红圈的部分：
 
-![系统信息](image/setup/image-5.png)
+![系统信息](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-5.png)
 
 **👉 检查显示的系统要求是否符合 ClassIsland 运行所需的要求。**
 
@@ -92,7 +92,7 @@ control /name Microsoft.System
 
 **👉 在桌面右键，点击【打开终端】。**
 
-![打开终端](image/setup/image-20.png)
+![打开终端](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-20.png)
 
 **👉 在终端中运行以下命令以查看系统信息。**
 
@@ -158,7 +158,7 @@ GLIBC: 2.35 | Arch: x86_64 | Debian: bookworm/sid
 
 此时您应该能看到如下页面：
 
-![应用下载页面](image/setup/image-6.png)
+![应用下载页面](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-6.png)
 
 在 Windows 中，应用有“依赖框架”和“含运行时”两种构建模式。顾名思义，“含运行时”版包含了应用运行所需的运行时，后续安装步骤中无需再安装 .NET 运行时。而“依赖框架”版与前者相对，不包含运行时，需要在后续步骤手动安装 .NET 运行时。您可以根据需要选择对应的版本。
 
@@ -166,7 +166,7 @@ GLIBC: 2.35 | Arch: x86_64 | Debian: bookworm/sid
 
 **👉 如果您的系统架构为 x64，直接点击 Windows 下的蓝色下载按钮下载即可。如果您的系统属于其它架构，则需要点击蓝色下载按钮旁的向下箭头展开更多的下载选项，选择对应的架构下载。**
 
-![Windows 下载](image/setup/image-7.png)
+![Windows 下载](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-7.png)
 
 不出意外的话，您应该会跳转到下载界面并开始下载。等待下载完成后，我们就可以将应用安装到您的设备上了。
 
@@ -178,13 +178,13 @@ GLIBC: 2.35 | Arch: x86_64 | Debian: bookworm/sid
 
 此时您应该能看到如下页面：
 
-![应用下载页面](image/setup/image-6.png)
+![应用下载页面](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-6.png)
 
 还记得刚刚查看的系统信息吗？您需要根据系统信息中的芯片类型信息下载适配对应芯片类型的应用。
 
 **👉 如果您的设备使用 Apple Silicon 芯片，直接点击 macOS 下的蓝色下载按钮下载即可。如果您的设备使用其它芯片类型，则需要点击蓝色下载按钮旁的向下箭头展开更多的下载选项，选择对应的芯片类型下载。**
 
-![macOS 下载](image/setup/image-8.png)
+![macOS 下载](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-8.png)
 
 不出意外的话，您应该会跳转到下载界面并开始下载。等待下载完成后，我们就可以将应用安装到您的设备上了。
 
@@ -194,11 +194,11 @@ GLIBC: 2.35 | Arch: x86_64 | Debian: bookworm/sid
 
 **👉 在启动器搜索并打开【应用商店】。**
 
-![UOS 在启动器搜索应用商店](image/setup/image-9.png)
+![UOS 在启动器搜索应用商店](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-9.png)
 
 **👉 点击搜索框，在应用市场搜索【ClassIsland】，然后选择第一个名为`ClassIsland`的应用下载。**
 
-![在应用商店搜索 ClassIsland](image/setup/image-10.png)
+![在应用商店搜索 ClassIsland](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-10.png)
 
 
 **银河麒麟**
@@ -208,7 +208,7 @@ GLIBC: 2.35 | Arch: x86_64 | Debian: bookworm/sid
 
 此时您应该能看到如下页面：
 
-![应用下载页面](image/setup/image-6.png)
+![应用下载页面](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-6.png)
 
 还记得刚刚查看的系统信息吗？您需要根据系统信息中的架构信息下载对应架构的应用。
 
@@ -216,7 +216,7 @@ ClassIsland 在 Linux 下同时支持”便携版“和”安装版“两种打�
 
 **👉 如果您的系统属于 x86_64 架构，直接点击 Linux 下的右侧蓝色【下载安装版】按钮下载即可。如果您的系统属于其它架构，则需要点击蓝色【下载安装版】按钮旁的向下箭头展开更多的下载选项，选择对应的架构下载。**
 
-![Debian 下载](image/setup/image-11.png)
+![Debian 下载](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-11.png)
 
 不出意外的话，您应该会跳转到下载界面并开始下载。等待下载完成后，我们就可以将应用安装到您的设备上了。
 
@@ -228,7 +228,7 @@ ClassIsland 在 Linux 下同时支持”便携版“和”安装版“两种打�
 
 此时您应该能看到如下页面：
 
-![应用下载页面](image/setup/image-6.png)
+![应用下载页面](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-6.png)
 
 还记得刚刚查看的系统信息吗？您需要根据系统信息中的架构信息下载对应架构的应用。
 
@@ -236,7 +236,7 @@ ClassIsland 在 Linux 下同时支持【便携版】和【安装版】两种打�
 
 **👉 如果您的系统属于 x86_64 架构，直接点击 Linux 下的右侧蓝色【下载安装版】按钮下载即可。如果您的系统属于其它架构，则需要点击蓝色【下载安装版】按钮旁的向下箭头展开更多的下载选项，选择对应的架构下载。**
 
-![Debian 下载](image/setup/image-11.png)
+![Debian 下载](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-11.png)
 
 不出意外的话，您应该会跳转到下载界面并开始下载。等待下载完成后，我们就可以将应用安装到您的设备上了。
 
@@ -266,13 +266,13 @@ ClassIsland 在 Linux 下同时支持【便携版】和【安装版】两种打�
 
 **👉 双击运行 `ClassIsland.exe`，启动应用。如果出现下图提示，点击【Download it now】按钮，并按照提示说明安装 .NET 运行时。**
 
-![安装 .NET 运行时](image/setup/1723087458369.png)
+![安装 .NET 运行时](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/1723087458369.png)
 
 **👉 在安装完 .NET 运行时后，再次双击运行 `ClassIsland.exe`。**
 
 如果一切正常，您应该能看到如下窗口：
 
-![ClassIsland OOBE](image/setup/image-12.png)
+![ClassIsland OOBE](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-12.png)
 
 
 **macOS**
@@ -280,13 +280,13 @@ ClassIsland 在 Linux 下同时支持【便携版】和【安装版】两种打�
 
 **👉 双击打开刚刚下载好的安装包文件，然后按照安装器的提示进行安装。**
 
-![安装器](image/setup/7.png)
+![安装器](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/7.png)
 
 **👉 安装完成后，在启动台或“应用程序”界面中搜索并启动 ClassIsland。**
 
 如果一切正常，您应该能看到如下窗口：
 
-![ClassIsland OOBE](image/setup/8.png)
+![ClassIsland OOBE](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/8.png)
 
 
 **统信 UOS**
@@ -296,11 +296,11 @@ ClassIsland 在 Linux 下同时支持【便携版】和【安装版】两种打�
 
 **👉 在启动器搜索并启动【ClassIsland】。**
 
-![打开 ClassIsland](image/setup/image-14.png)
+![打开 ClassIsland](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-14.png)
 
 如果一切正常，您应该能看到如下窗口：
 
-![ClassIsland OOBE](image/setup/image-15.png)
+![ClassIsland OOBE](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-15.png)
 
 
 **银河麒麟**
@@ -311,15 +311,15 @@ ClassIsland 在 Linux 下同时支持【便携版】和【安装版】两种打�
 > [!important]
 > 当出现询问是否允许安装未知来源应用的提示时，请点击【允许】。
 
-![安装器](image/setup/image-18.png)
+![安装器](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-18.png)
 
 **👉 安装完成后，在启动台或“应用程序”界面中搜索并启动 ClassIsland。**
 
-![打开 ClassIsland](image/setup/image-21.png)
+![打开 ClassIsland](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-21.png)
 
 如果一切正常，您应该能看到如下窗口：
 
-![ClassIsland OOBE](image/setup/image-19.png)
+![ClassIsland OOBE](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-19.png)
 
 
 **其它 Debian 衍生 OS**
@@ -333,11 +333,11 @@ sudo apt install ./你实际下载的文件名.deb
 
 **👉 成功执行上述命令后，在应用程序启动器搜索并启动 ClassIsland。**
 
-![打开 ClassIsland](image/setup/image-16.png)
+![打开 ClassIsland](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-16.png)
 
 如果一切正常，您应该能看到如下窗口：
 
-![ClassIsland OOBE](image/setup/image-17.png)
+![ClassIsland OOBE](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-17.png)
 
 
 ## 初始设置
@@ -350,6 +350,6 @@ sudo apt install ./你实际下载的文件名.deb
 
 当完成欢迎向导后，应用将重启。随后，我们应该能看到这样的界面：
 
-![应用主界面](image/setup/image-22.png)
+![应用主界面](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/setup/image-22.png)
 
 **🎉恭喜！至此您已完成了 ClassIsland 的安装操作。**

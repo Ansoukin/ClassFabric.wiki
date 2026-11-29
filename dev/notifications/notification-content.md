@@ -3,7 +3,7 @@
 > [!note]
 > 本文档已按 ClassFabric 2.2 校订（2026-09-30）：CF 2.2 中 `CreateTwoIconsMask` 的签名为 `CreateTwoIconsMask(string text, string leftIcon = "lucide(\ue0ff)", string rightIcon = "lucide(\ue224)", bool hasRightIcon = true, Action<NotificationContent>? factory = null)`，图标参数为**字符串图标表达式**而非旧版 `PackIconKind`。
 
-本文主要讲述了如何更深入地自定义提醒内容。阅读本章节前请先阅读章节[提醒](index)，以建立对提醒系统的基本了解。
+本文主要讲述了如何更深入地自定义提醒内容。阅读本章节前请先阅读章节[提醒](https://github.com/Ansoukin/ClassFabric/wiki/dev/notifications/index.md)，以建立对提醒系统的基本了解。
 
 提醒内容 [`NotificationContent`](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html) 对应了提醒对应部分（比如遮罩、正文等）的内容信息，指定了这部分显示的内容、显示时长和朗读内容等信息。同时 ClassIsland 也内置了一些[提醒内容模板](#提醒内容模板)，便于快速显示较为简单的提醒内容。
 
@@ -65,9 +65,9 @@ ClassIsland 内置了以下提醒内容模板，可以在显示提醒时通过�
 
 | 名称 | 类别 | 调用方法 | 截图 |
 | --- | --- | --- | --- |
-| 双图标提醒遮罩 | 遮罩 | [CreateTwoIconsMask](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html#ClassIsland_Core_Models_Notification_NotificationContent_CreateTwoIconsMask_System_String_System_String_System_String_System_Boolean_System_Action_ClassIsland_Core_Models_Notification_NotificationContent__) | ![双图标提醒遮罩截图\|270x0](image/notification-content/image-1.png) |
-| 简单文本 | 正文 | [CreateSimpleTextContent](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html#ClassIsland_Core_Models_Notification_NotificationContent_CreateSimpleTextContent_System_String_System_Action_ClassIsland_Core_Models_Notification_NotificationContent__) | ![简单文本截图\|270x0](image/notification-content/image.png) |
-| 滚动文本 | 正文 | [CreateRollingTextContent](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html#ClassIsland_Core_Models_Notification_NotificationContent_CreateRollingTextContent_System_String_System_Nullable_System_TimeSpan__System_Int32_System_Action_ClassIsland_Core_Models_Notification_NotificationContent__) | ![滚动文本截图\|270x0](image/notification-content/image-2.png) |
+| 双图标提醒遮罩 | 遮罩 | [CreateTwoIconsMask](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html#ClassIsland_Core_Models_Notification_NotificationContent_CreateTwoIconsMask_System_String_System_String_System_String_System_Boolean_System_Action_ClassIsland_Core_Models_Notification_NotificationContent__) | ![双图标提醒遮罩截图\|270x0](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/notifications/image/notification-content/image-1.png) |
+| 简单文本 | 正文 | [CreateSimpleTextContent](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html#ClassIsland_Core_Models_Notification_NotificationContent_CreateSimpleTextContent_System_String_System_Action_ClassIsland_Core_Models_Notification_NotificationContent__) | ![简单文本截图\|270x0](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/notifications/image/notification-content/image.png) |
+| 滚动文本 | 正文 | [CreateRollingTextContent](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html#ClassIsland_Core_Models_Notification_NotificationContent_CreateRollingTextContent_System_String_System_Nullable_System_TimeSpan__System_Int32_System_Action_ClassIsland_Core_Models_Notification_NotificationContent__) | ![滚动文本截图\|270x0](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/notifications/image/notification-content/image-2.png) |
 
 其中每种模板的调用方法均包含 `factory` 参数，用于在从模板创建提醒内容后修改提醒内容的信息（如时长等）。`factory` 接受一个 `Action<NotificationContent>` 类型的方法，其中第一个参数为创建好的提醒内容，例如：
 

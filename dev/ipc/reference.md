@@ -15,7 +15,7 @@
 
 ## 事件 ID
 
-以下是 ClassIsland 内置的事件 ID，这些 ID 以常量的形式存储在 IpcRoutedNotifyIds 类中。您可以将这些常量传入到事件 ID 参数中。关于事件的更多说明，请参阅文章[事件](../events)。
+以下是 ClassIsland 内置的事件 ID，这些 ID 以常量的形式存储在 IpcRoutedNotifyIds 类中。您可以将这些常量传入到事件 ID 参数中。关于事件的更多说明，请参阅文章[事件](https://github.com/Ansoukin/ClassFabric/wiki/dev/events.md)。
 
 | 常量名 | 事件 |
 | --- | --- |

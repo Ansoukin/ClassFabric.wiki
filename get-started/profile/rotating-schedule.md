@@ -9,7 +9,7 @@
 
 **👉️ 点击托盘图标，点击【应用设置】选项**
 
-![687](image/rotating-schedule/Pasted%20image%2020260404154143.png)
+![687](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/rotating-schedule/Pasted%20image%2020260404154143.png)
 
 > [!IMPORTANT]
 > “开学日期”为多周轮换的起点和每周的第一天。
@@ -21,13 +21,13 @@
 
 再次转到“编辑档案”页，点击
 
-![](image/rotating-schedule/Pasted%20image%2020260404154944.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/rotating-schedule/Pasted%20image%2020260404154944.png)
 
 **👉️ 在弹出的页面配置时间表以及触发规则。**
 
 （框选的地方为触发规则）
 
-![](image/classplan/Pasted%20image%2020260406233526.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260406233526.png)
 
 还是那个例子，小明的学校课程为双周轮换，第二周周六当天作息时间与其他日期的作息时间不同。小明需要为周六（第二周）添加课表，时间表选择您创建的周六（第二周）的时间表。这时点击周六（第二周）的课表，软件会自动切换到当天的时间表。
 
@@ -35,7 +35,7 @@
 
 **👉️ 录入后切换点击如图所示的按钮以切换到下周。**
 
-![](image/rotating-schedule/Pasted%20image%2020260404155520.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/rotating-schedule/Pasted%20image%2020260404155520.png)
 
 **👉️ 切换后再次重复上方操作**
 
@@ -49,7 +49,7 @@
 
 **👉️ 则可以勾选【复制自】复选框，在其后选择前一周这天对应的课表。**
 
-![](image/rotating-schedule/Pasted%20image%2020260404160627.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/rotating-schedule/Pasted%20image%2020260404160627.png)
 
 这样您只需要修改部分轮换的课程即可，可以帮助您节约宝贵的时间。
 

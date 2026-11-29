@@ -9,7 +9,7 @@
 
 ## 依赖注入
 
-ClassIsland 使用了依赖注入设计模式，在开始 ClassIsland 本体或插件开发前我们强烈建议您先了解[ClassIsland 中的依赖注入](dependency-injection)。
+ClassIsland 使用了依赖注入设计模式，在开始 ClassIsland 本体或插件开发前我们强烈建议您先了解[ClassIsland 中的依赖注入](https://github.com/Ansoukin/ClassFabric/wiki/dev/basics/dependency-injection.md)。
 
 <a id="xml-namespace"></a>
 
@@ -50,4 +50,4 @@ ClassIsland 使用了依赖注入设计模式，在开始 ClassIsland 本体或�
 
 ## 日志
 
-有些时候我们需要向日志中写入一些信息，以便于调试或记录运行时状态。我们建议插件开发者使用统一的由 ClassIsland 提供的日志记录器来记录日志。您可以查看文章[记录日志](logging)来了解如何在 ClassIsland 中使用日志记录器。
+有些时候我们需要向日志中写入一些信息，以便于调试或记录运行时状态。我们建议插件开发者使用统一的由 ClassIsland 提供的日志记录器来记录日志。您可以查看文章[记录日志](https://github.com/Ansoukin/ClassFabric/wiki/dev/basics/logging.md)来了解如何在 ClassIsland 中使用日志记录器。

@@ -3,9 +3,9 @@
 > [!note]
 > 本文档已按 ClassFabric 2.2 校订（2026-09-30）：`NotificationChannelInfo` 的图标参数在 CF 2.2 中为**字符串图标表达式**（`fluent(\uxxxx)` / `lucide(\uxxxx)` / `bitmap(uri)` 或单字符），示例代码已同步更新。
 
-![提醒设置中的提醒渠道](image/advanced/image.png)
+![提醒设置中的提醒渠道](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/notifications/image/advanced/image.png)
 
-提醒提供方除了可以以[提醒提供方](index#注册提醒提供方)为单位发送提醒和指定提醒高级设置，还可以以更细化的单位—— *提醒渠道*发送提醒和指定提醒高级设置。此功能适合包含较多提醒种类的提醒提供方来在逻辑上对发送的提醒进行细分，并便于用户为不同的提醒种类指定提醒高级设置。提醒渠道与提醒提供方的关系如下：
+提醒提供方除了可以以[提醒提供方](https://github.com/Ansoukin/ClassFabric/wiki/dev/notifications/index.md#注册提醒提供方)为单位发送提醒和指定提醒高级设置，还可以以更细化的单位—— *提醒渠道*发送提醒和指定提醒高级设置。此功能适合包含较多提醒种类的提醒提供方来在逻辑上对发送的提醒进行细分，并便于用户为不同的提醒种类指定提醒高级设置。提醒渠道与提醒提供方的关系如下：
 
 ``` mermaid
 graph LR
@@ -14,7 +14,7 @@ graph LR
     Provider --> Channel3["提醒渠道 3"]
 ```
 
-本文章假定您已阅读并了解文章[基本](index)包含的内容，建议未阅读此文章的开发者先阅读此文章，以了解提醒的相关概念。接下来我们介绍如何使用此功能。
+本文章假定您已阅读并了解文章[基本](https://github.com/Ansoukin/ClassFabric/wiki/dev/notifications/index.md)包含的内容，建议未阅读此文章的开发者先阅读此文章，以了解提醒的相关概念。接下来我们介绍如何使用此功能。
 
 ## 注册提醒渠道
 

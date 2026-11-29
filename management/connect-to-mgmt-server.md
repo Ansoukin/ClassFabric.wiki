@@ -6,7 +6,7 @@
 
 ## 从设置中加入
 
-ClassIsland 从[集控配置文件](configure#mgmt-configure)加载集控的相关设置。在编写好集控配置文件后，在【应用设置】->【更多选项（右上角三个点）】->【加入管理…】即可加载配置文件并连接到集控服务。
+ClassIsland 从[集控配置文件](https://github.com/Ansoukin/ClassFabric/wiki/management/configure.md#mgmt-configure)加载集控的相关设置。在编写好集控配置文件后，在【应用设置】->【更多选项（右上角三个点）】->【加入管理…】即可加载配置文件并连接到集控服务。
 
 ![image](https://github.com/HelloWRC/ClassIsland/assets/55006226/07d32ffc-a7a7-45e2-844e-58ae3f998d47)
 
@@ -32,4 +32,4 @@ ClassIsland 从[集控配置文件](configure#mgmt-configure)加载集控的相�
 ![image](https://github.com/HelloWRC/ClassIsland/assets/55006226/b354b1fa-7347-4204-9546-effe0045c56e)
 
 > [!NOTE]
-> 如果要禁用集控退出功能，可以在集控策略中将`AllowExitManagement`设置为`false`。[详细信息](policy#allowexitmanagement)
+> 如果要禁用集控退出功能，可以在集控策略中将`AllowExitManagement`设置为`false`。[详细信息](https://github.com/Ansoukin/ClassFabric/wiki/management/policy.md#allowexitmanagement)

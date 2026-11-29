@@ -4,7 +4,7 @@
 
 ## 主菜单
 
-![托盘菜单](image/basic/托盘菜单.png)
+![托盘菜单](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/basic/托盘菜单.png)
 
 应用在启动时，会在系统托盘创建一个托盘图标。在启动软件后，本应用会在任务栏托盘中显示软件的图标。如果您没有看到这个图标，请点击托盘左侧的展开按钮展开托盘菜单，并考虑将本软件的图标固定到任务栏上。
 
@@ -12,7 +12,7 @@
 
 ## 主界面
 
-![主界面](image/basic/主界面.png)
+![主界面](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/basic/主界面.png)
 
 应用会在桌面上创建一个具有半透明背景的窗口，默认停靠在屏幕中上方。该窗口会显示启用的课表，并标注当前的时间点。
 
@@ -31,7 +31,7 @@
 
 应用的课表组件默认会在当前的时间点旁显示附加信息（如图）。
 
-![附加信息](image/basic/附加信息.png)
+![附加信息](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/basic/附加信息.png)
 
 您可以在对应的[组件设置](classisland://app/settings/components)中开关附加信息的显示，以及调整显示的信息内容。
 
@@ -43,6 +43,6 @@
 
 应用默认会在时间点结束前 60 秒在显示附加信息的位置显示时间点结束读秒。
 
-![时间点结束倒计时](image/basic/时间点结束倒计时.png)
+![时间点结束倒计时](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/basic/时间点结束倒计时.png)
 
 您可以在对应的[组件设置](classisland://app/settings/components)中调整此功能。

@@ -3,7 +3,7 @@
 > [!NOTE]
 > **ClassIsland 欢迎您参与完善本条目☆Kira~**
 > 
-> 欢迎正在阅读这个条目的您协助编辑本条目。编辑前请阅读[条目编辑规范](../community/contributing)，并查找相关资料。ClassIsland 祝您在本文档度过愉快的时光。
+> 欢迎正在阅读这个条目的您协助编辑本条目。编辑前请阅读[条目编辑规范](https://github.com/Ansoukin/ClassFabric/wiki/community/contributing.md)，并查找相关资料。ClassIsland 祝您在本文档度过愉快的时光。
 > 
 
 ClassIsland 提供了插件功能，您可以在设置—[插件](classisland://app/settings/classisland.plugins/)的“插件市场”页面中寻找插件安装使用。
@@ -30,13 +30,13 @@ ClassIsland 提供了插件功能，您可以在设置—[插件](classisland://
 
 插件市场中展示了由 ClassIsland 社区开发者提供的插件，您可以在其中寻找并安装插件以扩展应用的功能。
 
-![插件市场](image/plugin/插件市场.png)
+![插件市场](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/plugin/插件市场.png)
 
 由于插件市场需要连接Github，如果由于网络问题无法连接Github或连接不稳定，您可以在更多选项-管理插件源尝试更换插件源为ghproxy或moeyy后刷新重试。
 
-![管理插件源](image/plugin/管理插件源.png)
+![管理插件源](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/plugin/管理插件源.png)
 
-![更换插件源](image/plugin/更换插件源.png)
+![更换插件源](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/plugin/更换插件源.png)
 
 ## 管理插件
 
@@ -44,7 +44,7 @@ ClassIsland 提供了插件功能，您可以在设置—[插件](classisland://
 
 插件存在更新时，点击更新按钮即可更新；点击插件后，如果想要禁用或卸载插件，在右侧取消勾选即可禁用插件，点击卸载按钮即可卸载插件。
 
-![插件管理](image/plugin/插件管理.png)
+![插件管理](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/plugin/插件管理.png)
 
 > [!TIP]
 > 安装、更新或卸载插件后，需要重启应用以使更改生效。
@@ -53,4 +53,4 @@ ClassIsland 提供了插件功能，您可以在设置—[插件](classisland://
 
 如果您有插件的安装包(`.cipx`)，您可以在设置—[插件](classisland://app/settings/classisland.plugins/)页面的更多设置中点击“从本地安装”按钮，选择安装包进行安装。
 
-![从本地安装](image/plugin/从本地安装.png)
+![从本地安装](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/plugin/从本地安装.png)

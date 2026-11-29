@@ -125,7 +125,7 @@ ClassIsland 集控配置文件的参考文档。
 
 ## 策略文件
 
-控制 ClassIsland 行为的各个策略，详见[策略文件](policy)。
+控制 ClassIsland 行为的各个策略，详见[策略文件](https://github.com/Ansoukin/ClassFabric/wiki/management/policy.md)。
 
 <a id="mgmt-profile"></a>
 

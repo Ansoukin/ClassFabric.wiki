@@ -20,13 +20,13 @@
 
 ### 提示“You must install or update .NET to run this application.”
 
-![1723087458369](../image/faq/1723087458369.png)
+![1723087458369](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/faq/1723087458369.png)
 
 出现这种弹窗一般是没安装 .NET 8 运行时。请点击【Download it now】或从[本链接](https://dotnet.microsoft.com/zh-cn/download/dotnet/thank-you/runtime-desktop-8.0.7-windows-x64-installer)下载 .NET 运行时，并运行下载的安装程序安装 .NET 运行时。完成后重新打开本软件即可。
 
 ### 关于在 Windows 7 系统的安装与使用
 
-我们已停止对 Windows 7 的支持；如需在 Windows 7 上使用 ClassIsland，请参考[在 Windows 7 中安装 ClassIsland](../setup#检查系统需求)。
+我们已停止对 Windows 7 的支持；如需在 Windows 7 上使用 ClassIsland，请参考[在 Windows 7 中安装 ClassIsland](https://github.com/Ansoukin/ClassFabric/wiki/app/setup.md#检查系统需求)。
 
 ## 系统
 
@@ -42,7 +42,7 @@
 
 在正常使用 ClassIsland 并将窗口层级设置为置顶时，有时可能会出现无法置顶到一些应用（如任务管理器、UWP 应用等）窗口上的情况（如图）。
 
-![1732330758619](image/faq/1732330758619.png)
+![1732330758619](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/faq/image/faq/1732330758619.png)
 
 产生这种情况的原因是 ClassIsland 所在的窗口段低于这些应用，或者是这些窗口也拥有置顶状态。您可以通过安装[UIAccess 提权](https://github.com/HelloWRC/GrantUiAccess)插件来解决这个问题。
 
@@ -61,4 +61,4 @@
 
 ### 正常使用时，电脑/大屏重启后配置文件丢失/回档
 
-这种情况可能是电脑意外断电，导致配置文件没有完全保存导致的。目前 ClassIsland 已尝试通过定期备份等方式尽量减小意外断电对配置文件的影响。如果您的配置文件不幸丢失或损坏，可以在应用目录下的`Backups`文件夹内找到定期创建的备份，并进行恢复；或者通过应用内置的恢复模式恢复此前的自动备份。详细请参阅[应用数据备份](../backup#恢复备份)文章。
+这种情况可能是电脑意外断电，导致配置文件没有完全保存导致的。目前 ClassIsland 已尝试通过定期备份等方式尽量减小意外断电对配置文件的影响。如果您的配置文件不幸丢失或损坏，可以在应用目录下的`Backups`文件夹内找到定期创建的备份，并进行恢复；或者通过应用内置的恢复模式恢复此前的自动备份。详细请参阅[应用数据备份](https://github.com/Ansoukin/ClassFabric/wiki/app/backup.md#恢复备份)文章。

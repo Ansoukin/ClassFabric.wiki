@@ -4,7 +4,7 @@
 
 ## 附加设置
 
-应用中的一些设置可以在科目、时间点、课表和时间表中单独设置。要了解此功能的详细信息，请阅读文章[附加设置](profile/attached-settings)。
+应用中的一些设置可以在科目、时间点、课表和时间表中单独设置。要了解此功能的详细信息，请阅读文章[附加设置](https://github.com/Ansoukin/ClassFabric/wiki/app/profile/attached-settings.md)。
 
 ## 上下课提醒
 

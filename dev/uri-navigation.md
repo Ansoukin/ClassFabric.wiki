@@ -1,7 +1,7 @@
 # 开发 Uri 导航
 
 > [!NOTE]
-> 本文章主要讲述开发人员如何注册自定义的 Uri 导航。如果您想了解应用内置的 Uri 导航路径，请参阅[Uri 导航](../app/uri-navigation)。
+> 本文章主要讲述开发人员如何注册自定义的 Uri 导航。如果您想了解应用内置的 Uri 导航路径，请参阅[Uri 导航](https://github.com/Ansoukin/ClassFabric/wiki/app/uri-navigation.md)。
 
 ClassIsland 支持通过 Uri 进行应用内导航，同时也支持注册系统 Url 协议，从应用外部打开特定的 Uri。
 
@@ -11,7 +11,7 @@ ClassIsland 的 Uri 导航协议是 `classisland://`。
 
 ## 注册导航
 
-要注册导航，您首先需要获取服务 `ClassIsland.Core.Abstractions.Services.IUriNavigationService`。获取服务的详细方法见[依赖注入](basics/dependency-injection)。
+要注册导航，您首先需要获取服务 `ClassIsland.Core.Abstractions.Services.IUriNavigationService`。获取服务的详细方法见[依赖注入](https://github.com/Ansoukin/ClassFabric/wiki/dev/basics/dependency-injection.md)。
 
 > [!NOTE]
 > 在本文的代码中，我们假定将获取到的服务存储在了属性 `UriNavigationService` 中。

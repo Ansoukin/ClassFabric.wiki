@@ -66,7 +66,7 @@
 
 2. 提问前，请在以下渠道搜索相关问题及其答案：
     - [本文档](https://docs.classisland.tech)
-    - [常见问题](../app/faq/faq)
+    - [常见问题](https://github.com/Ansoukin/ClassFabric/wiki/app/faq/faq.md)
     - [Issues](https://github.com/ClassIsland/ClassIsland/issues?q=is%3Aissue)
     - 搜索引擎（[必应](https://cn.bing.com/)、[百度](https://www.baidu.com/)等）
     
@@ -78,7 +78,7 @@
     - 您是如何遇到这个问题的，以及如何稳定复现这个问题；
     - 您做过哪些尝试来缓解或解决这个问题；
     - 系统环境（如操作系统版本等）；
-    - [程序日志](../app/faq/reporting-issue#收集日志)；
+    - [程序日志](https://github.com/Ansoukin/ClassFabric/wiki/app/faq/reporting-issue.md#收集日志)；
     - 问题发生时的截图和录屏；
     - 错误堆栈信息（如有）。
 

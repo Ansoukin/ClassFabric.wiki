@@ -27,7 +27,7 @@
 
 **👉️在创建仓库界面勾选【Add a README file】复选框**
 
-![1715485878305](../image/tutorial-create-management-config/1715485878305.png)
+![1715485878305](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/1715485878305.png)
 
 > [!NOTE]
 > 为了方便，我们在这里统一将仓库命名为`classisland-mgmt-cfg`，您也可以给仓库起一个您喜欢的名字。
@@ -36,13 +36,13 @@
 
 在仓库创建好之后，我们进入了仓库的主界面（如图所示）：
 
-![1715486027121](../image/tutorial-create-management-config/1715486027121.png)
+![1715486027121](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/1715486027121.png)
 
 现在我们需要进入 GitHub Codespaces 来编辑仓库里的文件。
 
 **👉️在仓库界面按下键盘上的<kbd>.</kbd>（英文句号）进入 GitHub Codespaces。**
 
-![1715486161995](../image/tutorial-create-management-config/1715486161995.png)
+![1715486161995](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/1715486161995.png)
 
 现在万事俱备，我们可以开始编写集控的配置文件了。
 
@@ -65,7 +65,7 @@
 这就是一个最基础的清单文件了。这个文件说明了服务器类型是静态托管的，服务的核心版本是 `2.0.0.0`，并且说明了组织名称。我们之后会根据需要逐渐完善这个文件。
 
 > [!TIP]
-> 您可以试着根据[集控配置文档](../configure#mgmt-manifest)中的说明修改`OrganizationName`字段，设置自定义的组织名。
+> 您可以试着根据[集控配置文档](https://github.com/Ansoukin/ClassFabric/wiki/management/configure.md#mgmt-manifest)中的说明修改`OrganizationName`字段，设置自定义的组织名。
 
 **👉️在编辑器【Git】工具窗口中提交更改。**
 
@@ -93,14 +93,14 @@
 
 **👉同意许可协议，然后点击【加入集控】按钮。**
 
-![1715487543978](../image/tutorial-create-management-config/1715487543978.png)
+![1715487543978](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/1715487543978.png)
 
 > [!TIP]
-> 如果您先前已经完成欢迎向导，您可以[根据此处的文档](../connect-to-mgmt-server)来加入集控。
+> 如果您先前已经完成欢迎向导，您可以[根据此处的文档](https://github.com/Ansoukin/ClassFabric/wiki/management/connect-to-mgmt-server.md)来加入集控。
 
 此时会弹出集控加入界面，并自动加载了我们刚刚放置在应用目录下的`ManagementPreset.json`文件。您可以点击【浏览】按钮选择其它的配置文件。
 
-![1715487558487](../image/tutorial-create-management-config/1715487558487.png)
+![1715487558487](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/1715487558487.png)
 
 **👉在 ID 一栏填入`TEST`**
 
@@ -112,15 +112,15 @@ ID 在此处可以标识 ClassIsland 实例。在后续的实际应用中，您�
 
 **👉在弹出的确认提示框上，点击【加入】按钮。**
 
-![1715487625695](../image/tutorial-create-management-config/1715487625695.png)
+![1715487625695](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/1715487625695.png)
 
 **👉在弹出的加入成功提示框上，点击【确定】按钮。**
 
-![1715487641719](../image/tutorial-create-management-config/1715487641719.png)
+![1715487641719](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/1715487641719.png)
 
 此时应用会重新启动。在重新启动后，进入【应用设置】，您可以看到右上角出现了【由贵单位管理】徽章。
 
-![1715487682961](../image/tutorial-create-management-config/1715487682961.png)
+![1715487682961](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/1715487682961.png)
 
 🎉恭喜！您现在已经成功地加入了集控！
 
@@ -140,7 +140,7 @@ ID 在此处可以标识 ClassIsland 实例。在后续的实际应用中，您�
 
 这些文件分别存储了科目、时间表和课表信息。尽管这些文件仍然以 ClassIsland 档案文件格式存储，但在加载时只会加载相应的部分。您也可以上传并使用自己的档案文件。
 
-如何拆分档案文件,您可以参考[这篇文档](tutorial-partition-management-config)。
+如何拆分档案文件,您可以参考[这篇文档](https://github.com/Ansoukin/ClassFabric/wiki/management/tutorial-create-management-config/tutorial-partition-management-config.md)。
 
 **👉在`manifest.json`中添加以下高亮代码，并将所有 url 中中用户名部分替换成你的 GitHub 用户名。**
 
@@ -164,7 +164,7 @@ ID 在此处可以标识 ClassIsland 实例。在后续的实际应用中，您�
 }
 ```
 
-在我们刚刚添加的内容中，包含了 3 个 url，以及对应 url 的版本。这些 url 分别指向我们存储到 GitHub 仓库上的科目、时间表和课表信息。这些字段被称为[`ReVersionString`](../configure#reversionstring)，可以存储 url 和对应 url 的版本。在 ClassIsland 拉取清单时，只有在检测到 url 版本比本地存储的版本更新时，才会更新相关数据。
+在我们刚刚添加的内容中，包含了 3 个 url，以及对应 url 的版本。这些 url 分别指向我们存储到 GitHub 仓库上的科目、时间表和课表信息。这些字段被称为[`ReVersionString`](https://github.com/Ansoukin/ClassFabric/wiki/management/configure.md#reversionstring)，可以存储 url 和对应 url 的版本。在 ClassIsland 拉取清单时，只有在检测到 url 版本比本地存储的版本更新时，才会更新相关数据。
 
 > [!WARNING]
 > 在修改这些字段的 url，或者这些字段的 url 指向的内容时，请务必记得增加版本数，否则 ClassIsland 实例可能不会更新这些数据。
@@ -175,7 +175,7 @@ ID 在此处可以标识 ClassIsland 实例。在后续的实际应用中，您�
 
 如果前面的步骤没有差错，ClassIsland 会自动拉取档案。您可以在启动应用后，进入【档案编辑】界面，查看拉取的档案。
 
-![1715490985052](../image/tutorial-create-management-config/1715490985052.png)
+![1715490985052](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/1715490985052.png)
 
 ## 应用 url 模板
 
@@ -195,7 +195,7 @@ https://example.com/client/TEST/policy.json
 
 我们可以用利用这一个特性，为每一台设备上的 ClassIsland 实例指派不同的 id，以在 ClassIsland 获取清单文件时，通过将清单中 url 中的模板替换成实例的 id 来实现向不同的设备分配不同的课表配置。
 
-要了解更多关于 Url 模板的用法，可以看看[这篇文档](../client-identify#url-template)。
+要了解更多关于 Url 模板的用法，可以看看[这篇文档](https://github.com/Ansoukin/ClassFabric/wiki/management/client-identify.md#url-template)。
 
 **👉️在仓库中新建两个文件夹，分别命名为`TEST`和`HELLO`**
 
@@ -231,7 +231,7 @@ https://example.com/client/TEST/policy.json
 
 **👉️重启 ClassIsland 实例。**
 
-现在我们已经成功地添加了模板。您可以试着先[退出集控](../connect-to-mgmt-server#exit)，然后再以`HELLO`的 id 加入集控。您可以看到应用已经拉取了不同的课表。
+现在我们已经成功地添加了模板。您可以试着先[退出集控](https://github.com/Ansoukin/ClassFabric/wiki/management/connect-to-mgmt-server.md#exit)，然后再以`HELLO`的 id 加入集控。您可以看到应用已经拉取了不同的课表。
 
 在实际情况下，您可以根据需要，在不同的 url 上添加模板。
 
@@ -247,7 +247,7 @@ https://example.com/client/TEST/policy.json
 }
 ```
 
-上面是一个简单的[策略文件](../policy)，告诉 ClassIsland 应该禁止编辑设置文件。
+上面是一个简单的[策略文件](https://github.com/Ansoukin/ClassFabric/wiki/management/policy.md)，告诉 ClassIsland 应该禁止编辑设置文件。
 
 **👉在`manifest.json`中替换以下高亮代码，并将所有 url 中中用户名部分替换成你的 GitHub 用户名。**
 
@@ -283,9 +283,9 @@ https://example.com/client/TEST/policy.json
 
 在重启应用后打开设置界面，您可以看到设置编辑功能已被禁用。
 
-![1716004833729](../image/tutorial-create-management-config/1716004833729.png)
+![1716004833729](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/1716004833729.png)
 
-您可以进一步阅读[策略文件](../policy)文档，了解其它的策略配置，并根据需要自定义策略。
+您可以进一步阅读[策略文件](https://github.com/Ansoukin/ClassFabric/wiki/management/policy.md)文档，了解其它的策略配置，并根据需要自定义策略。
 
 ## 结语
 

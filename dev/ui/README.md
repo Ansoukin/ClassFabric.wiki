@@ -6,4 +6,4 @@
 
 本部分的包含以下内容：
 
-- [图标表达式](iconexpr)
+- [图标表达式](https://github.com/Ansoukin/ClassFabric/wiki/dev/ui/iconexpr.md)

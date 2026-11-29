@@ -4,7 +4,7 @@
 
 ## 获取日志记录器
 
-您可以通过[从主机获取](dependency-injection#获取服务) [`ILogger`](https://learn.microsoft.com/zh-cn/dotnet/api/microsoft.extensions.logging.ilogger) 服务来获取日志记录器，并使用它来将日志记录到日志文件、终端输出、日志窗口等位置。在获取 [`ILogger`](https://learn.microsoft.com/zh-cn/dotnet/api/microsoft.extensions.logging.ilogger) 服务时，需要通过此接口的泛型参数指定日志记录器的类别，例如：
+您可以通过[从主机获取](https://github.com/Ansoukin/ClassFabric/wiki/dev/basics/dependency-injection.md#获取服务) [`ILogger`](https://learn.microsoft.com/zh-cn/dotnet/api/microsoft.extensions.logging.ilogger) 服务来获取日志记录器，并使用它来将日志记录到日志文件、终端输出、日志窗口等位置。在获取 [`ILogger`](https://learn.microsoft.com/zh-cn/dotnet/api/microsoft.extensions.logging.ilogger) 服务时，需要通过此接口的泛型参数指定日志记录器的类别，例如：
 
 
 

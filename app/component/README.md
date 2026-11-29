@@ -1,9 +1,9 @@
 # 组件
 
 > [!NOTE]
-> 如果您想了解如何开发组件，请参考[开发文档](../../dev/components)。
+> 如果您想了解如何开发组件，请参考[开发文档](https://github.com/Ansoukin/ClassFabric/wiki/dev/components.md)。
 
-![组件页](image/README/组件页.png)
+![组件页](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/component/image/README/组件页.png)
 
 您可以通过[【组件】](classisland://app/settings/components)设置页面自定义要在主界面上显示的信息。
 
@@ -18,7 +18,7 @@
 
 使用鼠标或触屏将组件从组件库拖动到组件栏中即可添加组件。
 
-![添加组件](image/README/添加组件.png)
+![添加组件](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/component/image/README/添加组件.png)
 
 
 **调整组件顺序**
@@ -26,16 +26,16 @@
 
 将组件栏中的组件拖动到其他位置后松开即可调整组件顺序。
 
-![调整组件顺序](image/README/调整组件顺序.png)
+![调整组件顺序](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/component/image/README/调整组件顺序.png)
 
 
 点击组件旁的【删除】按钮即可删除选中的组件。
 
 ## 组件高级设置
 
-![组件高级设置](image/README/组件高级设置.png)
+![组件高级设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/component/image/README/组件高级设置.png)
 
-- **按规则隐藏:** 启用该设置后，您可以点击“编辑规则集”按钮，设置[规则集](../automation#规则集)。当规则集被满足时，该组件将会被隐藏，不再在主界面显示或占用位置。
+- **按规则隐藏:** 启用该设置后，您可以点击“编辑规则集”按钮，设置[规则集](https://github.com/Ansoukin/ClassFabric/wiki/app/automation.md#规则集)。当规则集被满足时，该组件将会被隐藏，不再在主界面显示或占用位置。
 - **字体:** 启用“字体大小”或“字体颜色”设置后，您可以设置该组件的字体大小。该设置优先级高于您在“外观”界面设置的同类设置。
 - **对齐方式:** 该设置仅在容器组件处且容器组件有宽度设置时实际生效，默认为“拉伸”。为容器组件设置后，其所有的子组件将在该容器组件内按照设置居左/中/右对齐。
 - **固定宽度/宽度限制:** 启用并设置固定宽度后，不论组件内容实际长度，该组件都占用（显示）你设定的宽度，且超出宽度的内容会被从右截断。宽度限制类似。
@@ -61,13 +61,13 @@ ClassIsland 共有四类字体大小设置，字体自小到大（默认情况�
 
 ## 课程表组件
 
-![课程表组件](image/README/课程表组件.png)
+![课程表组件](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/component/image/README/课程表组件.png)
 
-应用默认在主界面上显示的课表事实上也是一个组件，您可以在对应的[“组件设置”](classisland://app/settings/components)中调整相关的设置。课程表显示相关设置也可以在[附加设置](../advanced#附加设置)中指定。
+应用默认在主界面上显示的课表事实上也是一个组件，您可以在对应的[“组件设置”](classisland://app/settings/components)中调整相关的设置。课程表显示相关设置也可以在[附加设置](https://github.com/Ansoukin/ClassFabric/wiki/app/advanced.md#附加设置)中指定。
 
 ## 多行组件
 
-![多行组件](image/README/多行组件.png)
+![多行组件](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/component/image/README/多行组件.png)
 
 单击组件两侧的空白位置后，设置界面将显示多行组件操作按钮。
 

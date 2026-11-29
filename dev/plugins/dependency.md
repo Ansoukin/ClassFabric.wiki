@@ -1,9 +1,9 @@
 # 插件依赖
 
 > [!note]
-> 在阅读本文前，建议先了解[插件的程序集加载上下文隔离机制](basics#程序集隔离)。
+> 在阅读本文前，建议先了解[插件的程序集加载上下文隔离机制](https://github.com/Ansoukin/ClassFabric/wiki/dev/plugins/basics.md#程序集隔离)。
 
-![一个具有依赖的插件](image/dependency/image.png)
+![一个具有依赖的插件](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/plugins/image/dependency/image.png)
 
 在开发 ClassIsland 插件时，有时我们想要调用其它插件里的功能，或者与其它插件联动。这时我们可以通过在插件清单声明插件依赖，允许插件加载指定插件程序集上下文里的类型，实现调用其它插件的功能和插件间联动。被依赖的插件会先于依赖它的插件加载，以确保被依赖的插件已经初始化完成。
 
@@ -48,7 +48,7 @@ flowchart LR
     C -->|"引用"| B
 ```
 
-其中 `A.Plugin.Core` 项目包含了被依赖的插件 `A.Plugin` 中服务的抽象接口。`B.Plugin` 项目引用了 `A.Plugin.Core` 项目，从而可以访问并调用 `A.Plugin` 中实现的服务。关于如何暴露服务的详细内容，请见[依赖注入中的暴露服务章节](../basics/dependency-injection#暴露服务)。
+其中 `A.Plugin.Core` 项目包含了被依赖的插件 `A.Plugin` 中服务的抽象接口。`B.Plugin` 项目引用了 `A.Plugin.Core` 项目，从而可以访问并调用 `A.Plugin` 中实现的服务。关于如何暴露服务的详细内容，请见[依赖注入中的暴露服务章节](https://github.com/Ansoukin/ClassFabric/wiki/dev/basics/dependency-injection.md#暴露服务)。
 
 为了能让其它插件调用 `A.Plugin.Core` 中定义的服务和接口，我们可以将这个项目打包并发布到 [nuget.org](https://www.nuget.org/) 上，让其它插件引用并使用。
 
@@ -56,7 +56,7 @@ flowchart LR
 
 在[声明插件依赖](#添加插件依赖)并引用了这个插件提供的共享库后，我们就可以在依赖此插件的插件中引用并调用 `A.Plugin.Core` 中定义的服务和各种接口了。
 
-如果插件依赖是可选的，那么依赖的插件所提供的服务可能存在不存在的情况，这时我们需要考虑妥善处理这种情况。如果您通过[依赖注入](../basics/dependency-injection)调用了依赖插件的服务或功能，可能需要考虑将这个服务声明为可选的，或者通过 `IAppHost.TryGetService<T>()` 方法来获取服务，避免在服务不存在时抛出异常。
+如果插件依赖是可选的，那么依赖的插件所提供的服务可能存在不存在的情况，这时我们需要考虑妥善处理这种情况。如果您通过[依赖注入](https://github.com/Ansoukin/ClassFabric/wiki/dev/basics/dependency-injection.md)调用了依赖插件的服务或功能，可能需要考虑将这个服务声明为可选的，或者通过 `IAppHost.TryGetService<T>()` 方法来获取服务，避免在服务不存在时抛出异常。
 
 ## 插件依赖是如何工作的
 

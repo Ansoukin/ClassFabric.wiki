@@ -2,7 +2,7 @@
 
 本文章主要描述 ClassIsland 内置的备份功能，以及如何手动备份和恢复应用数据。
 
-![备份页](image/backup/备份页.png)
+![备份页](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/backup/备份页.png)
 
 ClassIsland 内置了应用数据备份功能，可以在[【应用设置】->【存储】](classisland://app/settings/storage)中查看和调整相关设置。
 
@@ -10,7 +10,7 @@ ClassIsland 内置了应用数据备份功能，可以在[【应用设置】->�
 
 - `Settings.json` - 应用设置
 - `Config/` - 应用其它配置
-- `Profiles/` - [档案](profile/README)信息（包括课表、时间表、科目等）
+- `Profiles/` - [档案](https://github.com/Ansoukin/ClassFabric/wiki/app/profile/README.md)信息（包括课表、时间表、科目等）
 
 > [!NOTE]
 > 为了您的数据安全，在使用应用内置的备份功能的同时，也建议您手动将相关配置文件备份到其它地方。
@@ -27,4 +27,4 @@ ClassIsland 在版本更新时，会自动将应用数据备份到`./Backups/Upd
 
 如果出现配置文件损坏/丢失等情况，您可以在设置窗口右上角找到“重启到恢复模式”，以恢复备份。
 
-![重启到恢复模式](image/backup/重启到恢复模式.png)
+![重启到恢复模式](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/image/backup/重启到恢复模式.png)

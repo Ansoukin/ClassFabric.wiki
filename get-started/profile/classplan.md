@@ -5,13 +5,13 @@
 
 ## 打开档案编辑器
 
-![托盘菜单](image/classplan/托盘菜单.png)
+![托盘菜单](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/托盘菜单.png)
 
 **👉️ 右键托盘图标，并且点击【编辑档案】按钮。**
 
 ## 编辑档案
 
-![](image/classplan/Pasted%20image%2020260404143036.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260404143036.png)
 
 进入档案编辑后，默认档案为“Default.json"（笔者这里已经配置好了，显示为‘G10-728.json’）。
 
@@ -21,17 +21,17 @@
 
 课表是在某一天具体的课程安排，由课程和触发规则两部分组成。课表的时间安排来源于课表对应的时间表。各个课程表设置相互独立。在开始录入课表前，您应该先录入时间表（详见文章“[时间表](https://docs.classisland.tech/app/profile/time-layout.html)”）。时间表需按学校实际的作息安排设定，并且可以被多个课表重复使用。（如下图）
 
-![](image/classplan/Pasted%20image%2020260404211340.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260404211340.png)
 
 在课表中，可以给对应时间表中每个上课类型的时间点设置一个上课的科目。科目来源于在【科目】选项卡中定义的科目（详见文章“[科目](https://docs.classisland.tech/app/profile/subject.html)”）。
 
-![](image/classplan/Pasted%20image%2020260404180158.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260404180158.png)
 
 ### 时间表
 
 时间表规定了在一天中各个时间点，如上课、课间休息等。课表将根据此时间表显示对应的课程。
 
-![](image/classplan/Pasted%20image%2020260404175931.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260404175931.png)
 
 当使用了该时间表的课表启用时，会在主界面上显示所有的时间点，并根据当前时间展开显示当前的时间点。
 
@@ -47,11 +47,11 @@
 
 **👉️ 点击【时间表】页签，再点击【添加】按钮。**
 
-![](image/classplan/Pasted%20image%2020260406231533.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260406231533.png)
 
 接下来您可以在此修改时间表名称，也可以保持默认。若贵校含有多种作息安排（如周六日与其他日时间安排不同），则建议修改时间表名称以免混淆。
 
-![](image/classplan/Pasted%20image%2020260406231709.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260406231709.png)
 
 **👉️ 接下来点击空白区域完成时间表的添加。**
 
@@ -70,7 +70,7 @@
 
 下图中是时间表编辑界面。
 
-![](image/classplan/Pasted%20image%2020260404144047.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260404144047.png)
 
 ### 添加“上课”时间点
 
@@ -100,7 +100,7 @@
 
 在此之后，您就完成了时间表编辑。
 
-![](image/classplan/Pasted%20image%2020260404144451.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260404144451.png)
 
 编辑好的时间表类似于上图。时间表的设置因校而异，您的时间表未必与笔者的相同。
  
@@ -108,7 +108,7 @@
 
 **👉️ 点击【科目】页签**
 
-![](image/classplan/Pasted%20image%2020260405221623.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260405221623.png)
 
 科目包含了对应科目的名称、授课教师等信息，可以被课程安排使用。本应用内置了一些科目，您也可以根据实际需要进行调整。以下是可以调整的信息及其说明：  
 
@@ -119,7 +119,7 @@
 | 科任老师    | 对应科目的授课老师。                       |
 | 是否为户外课程 | 该科目是否需要到户外上课。                    |
 
-![](image/classplan/Pasted%20image%2020260404145842.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260404145842.png)
 
 您可以直接在科目编辑界面左侧的表格中录入科目，也可以选中科目后在右侧编辑科目的详细信息。您可以同时选中多个科目，进行复制、删除等操作。
 
@@ -129,15 +129,15 @@
 
 **👉️ 点击【课表】页签**
 
-![](image/classplan/Pasted%20image%2020260405221719.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260405221719.png)
 
 您会看到课程表表格编辑页面，在此您可以快速查看一周的课程。（此处笔者已配置好）
 
-![](image/classplan/Pasted%20image%2020260404211551.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260404211551.png)
 
 **👉️ 点击【 + 新课表】**
 
-![](image/rotating-schedule/Pasted%20image%2020260404154808.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/rotating-schedule/Pasted%20image%2020260404154808.png)
 
 现在新建的课表就显示出来了。每列代表这一天启用的课表，而每一行对应的是这周对应时间点的课程。
 
@@ -148,7 +148,7 @@
 如果您不小心点错了，您可用双击点错的方格以更改课程或者单击后在右侧面板进行更改。
 
 
-![](image/classplan/Pasted%20image%2020260404150234.png)
+![](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/profile/image/classplan/Pasted%20image%2020260404150234.png)
 
 课程表配置的详细信息请参考“多周轮换”部分。
 

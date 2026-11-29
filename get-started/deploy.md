@@ -15,7 +15,7 @@
 
 **👉 在开始之前，做好以下准备：**
 
-- 按照[检查系统配置](setup#检查系统配置)章节的指引，获取班级大屏的系统信息
+- 按照[检查系统配置](https://github.com/Ansoukin/ClassFabric/wiki/get-started/setup.md#检查系统配置)章节的指引，获取班级大屏的系统信息
 - 在您的设备上配置好的 ClassIsland 实例
 - 一个存储空间至少 4GB 的合格正牌 U 盘，以便传输应用数据
     您也可以通过其它介质（如网盘）来传输应用数据文件
@@ -28,7 +28,7 @@
 
 **👉 打开主菜单，点击【应用设置…】打开应用设置窗口。**
 
-![打开应用设置](image/notification/image-4.png)
+![打开应用设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-4.png)
 
 **👉 点击【更多选项…（右上角三个点）】按钮，然后点击弹出的菜单中的【数据迁移…】选项。**
 
@@ -52,20 +52,20 @@
 
 当出现这个页面时，就说明导出已顺利完成。这样我们就获得了 ClassIsland 数据文件（.cidata）。我们接下来可以在其它 ClassIsland 实例中导入此文件。
 
-![导出完成](image/deploy/image.png)
+![导出完成](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/deploy/image.png)
 
 ## 下载与安装 ClassIsland 本体
 
 我们接下来还需要准备安装到大屏的 ClassIsland 本体。您可以在家中将应用本体下载好，然后再拷贝到大屏上；您也可以在大屏上现场下载应用。
 
-**👉 按照[下载与安装](setup)的步骤下载 ClassIsland 本体。**
+**👉 按照[下载与安装](https://github.com/Ansoukin/ClassFabric/wiki/get-started/setup.md)的步骤下载 ClassIsland 本体。**
 
 如果您在您的电脑上下载好了本体，**👉 将下载好的文件拷贝到您用于转移数据的 U 盘或其它介质。**
 
 > [!warning]
 > 别忘了把 U 盘带去学校。
 
-将您用于转移数据的 U 盘或其它介质带到学校后，或者是在学校电脑上下载好应用本体后，**👉 按照[下载与安装](setup)的步骤安装 ClassIsland 本体。**
+将您用于转移数据的 U 盘或其它介质带到学校后，或者是在学校电脑上下载好应用本体后，**👉 按照[下载与安装](https://github.com/Ansoukin/ClassFabric/wiki/get-started/setup.md)的步骤安装 ClassIsland 本体。**
 
 至此，我们就已经成功地将 ClassIsland 部署到大屏电脑上了，接下来我们需要将数据导入到应用中。
 
@@ -79,7 +79,7 @@
 
 如果您已完成初始设置，**👉 打开主菜单，点击【应用设置…】打开应用设置窗口。**
 
-![打开应用设置](image/notification/image-4.png)
+![打开应用设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/notification/image-4.png)
 
 **👉 点击【更多选项…（右上角三个点）】按钮，然后点击弹出的菜单中的【数据迁移…】选项。**
 
@@ -103,7 +103,7 @@
 
 稍等片刻，当应用出现这个页面时，就说明我们已经成功将在您个人设备上配置好的应用数据转移到了大屏上。
 
-![导入完成](image/deploy/image-1.png)
+![导入完成](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/deploy/image-1.png)
 
 **🎉恭喜！您已成功将 ClassIsland 部署到班级大屏上！**
 

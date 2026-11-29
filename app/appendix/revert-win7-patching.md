@@ -12,4 +12,4 @@
     ```
 
 2. 重启电脑
-3. 按照文章[安装与开始](../setup#检查系统需求)的方法安装 .NET 6 版本的 ClassIsland，替换原来 .NET 8 版本的 ClassIsland。只需替换 `ClassIsland.exe` ，不需要操作其它文件。
+3. 按照文章[安装与开始](https://github.com/Ansoukin/ClassFabric/wiki/app/setup.md#检查系统需求)的方法安装 .NET 6 版本的 ClassIsland，替换原来 .NET 8 版本的 ClassIsland。只需替换 `ClassIsland.exe` ，不需要操作其它文件。

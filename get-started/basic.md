@@ -6,19 +6,19 @@
 
 您可能已经注意到，在完成应用的初始设置后，应用弹出了如下图所示的教学窗口。
 
-![教学](image/basic/image.png)
+![教学](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image.png)
 
 这个教学窗口可以像本文档一样，引导您一步一步上手 ClassIsland。因此，您也可以将本教程作为与应用内教学平行的参考资料使用。
 
 **如果您暂时不想看这部分的教学，或者在进行教学时遇到卡死，可以点击屏幕左下角的跳过按钮跳过当前段落的教学。**
 
-![跳过教学](image/basic/image-1.png)
+![跳过教学](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image-1.png)
 
 此外，**您也可以在教学中心中查看并学习教学，打开教学中心的方法将在后面介绍。**
 
 ## 主界面
 
-![主界面](image/basic/image-4.png)
+![主界面](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image-4.png)
 
 **在上图中划蓝圈的部分是应用的主界面，课表等信息都会显示在这个界面中**。主界面的外观和内容都支持自定义，我们后面将介绍自定义主界面外观和内容的方法。
 
@@ -36,7 +36,7 @@
 
 **👉 点击展开托盘菜单按钮展开托盘菜单，然后右键 ClassIsland 图标。**
 
-![打开主菜单](image/basic/image-2.png)
+![打开主菜单](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image-2.png)
 
 此时图标旁弹出了如图所示的主菜单，主菜单功能我们会在后续的教学中进行介绍。
 
@@ -46,11 +46,11 @@
 
 **👉 打开主菜单，然后点击【应用设置…】选项。**
 
-![打开应用设置](image/basic/image-5.png)
+![打开应用设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image-5.png)
 
 此时我们打开了应用设置窗口。应用设置窗口由图示的几个部分组成：
 
-![应用设置](image/basic/image-3.png)
+![应用设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image-3.png)
 
 | 部分 | 说明 |
 | --- | --- |
@@ -63,7 +63,7 @@
 
 **一般情况下，学期开始时间被设置为本学期开学那一周的星期一。**
 
-![学期开始时间](image/basic/image-8.png)
+![学期开始时间](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image-8.png)
 
 **👉 现在，您可以按需求将学期开始时间设置为本学期第一周的星期一。**
 
@@ -75,17 +75,17 @@
 
 **👉 打开主菜单，然后点击【编辑主界面…】选项。**
 
-![进入编辑模式](image/basic/image-7.png)
+![进入编辑模式](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image-7.png)
 
 此时我们进入了如图的编辑模式：
 
-![编辑模式](image/basic/image-6.png)
+![编辑模式](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image-6.png)
 
 编辑模式的详细使用方法我们会在以后介绍。在这之前，我们要先退出编辑模式。
 
 **👉 点击【完成】按钮，退出编辑模式。**
 
-![退出编辑模式](image/basic/image-9.png)
+![退出编辑模式](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image-9.png)
 
 ## 教学中心
 
@@ -93,15 +93,15 @@
 
 **👉 打开主菜单，然后点击【教学…】选项。**
 
-![打开教学中心](image/basic/image-10.png)
+![打开教学中心](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image-10.png)
 
 此时我们打开了如图所示的界面：
 
-![教学中心](image/basic/image-11.png)
+![教学中心](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image-11.png)
 
 在教学中心，我们可以选择教学章节和查看教学，并支持分段查看教学。点击教学卡片可以展开教学详细信息，您可以点击【播放教程】按钮播放教学，或者选择特定的段落播放。
 
-![查看教学](image/basic/image-12.png)
+![查看教学](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/get-started/image/basic/image-12.png)
 
 ***
 

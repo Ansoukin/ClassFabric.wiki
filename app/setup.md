@@ -18,14 +18,14 @@
 
 - 4GB 及以上的运行内存
 
-ClassIsland 的部分功能只在部分平台上可用，详细可见文章[平台功能](appendix/platforms)。
+ClassIsland 的部分功能只在部分平台上可用，详细可见文章[平台功能](https://github.com/Ansoukin/ClassFabric/wiki/app/appendix/platforms.md)。
 
 ## 下载应用本体
 
 > [!NOTE]
 > **高级**
 > 
-> 如果您想体验最新功能，可以前往[GitHub Actions](https://github.com/ClassIsland/ClassIsland/actions/workflows/build_release.yml)下载带有最新变更的构建。如果您想自行构建 ClassIsland，请参考[开发文档](../dev/get-started/development)。
+> 如果您想体验最新功能，可以前往[GitHub Actions](https://github.com/ClassIsland/ClassIsland/actions/workflows/build_release.yml)下载带有最新变更的构建。如果您想自行构建 ClassIsland，请参考[开发文档](https://github.com/Ansoukin/ClassFabric/wiki/dev/get-started/development.md)。
 
 您可以通过多种渠道下载到 ClassIsland。
 
@@ -104,7 +104,7 @@ ClassIsland 2 不支持在 Windows 7 上运行。
 
 ## 遇到问题？
 
-如果安装时遇到问题，请参阅[常见问题](faq/faq#安装时)文章。如果问题无法解决，您可以[在社区求助](../community/README)。
+如果安装时遇到问题，请参阅[常见问题](https://github.com/Ansoukin/ClassFabric/wiki/app/faq/faq.md#安装时)文章。如果问题无法解决，您可以[在社区求助](https://github.com/Ansoukin/ClassFabric/wiki/community/README.md)。
 
 ## 开始使用
 

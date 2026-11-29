@@ -48,7 +48,7 @@ foo.DoSomething()
 
 上面的代码会在 ClassIsland 的终端中输出“Foobar”。
 
-您可以浏览[IPC 参考文章](reference#服务)来了解可以远程调用的服务。
+您可以浏览[IPC 参考文章](https://github.com/Ansoukin/ClassFabric/wiki/dev/ipc/reference.md#服务)来了解可以远程调用的服务。
 
 ## 侦听事件
 
@@ -61,7 +61,7 @@ foo.DoSomething()
 
 | 参数名 | 类型 | 必须？ | 说明 |
 | --- | --- | --- | --- |
-| routedPath | `string` | **是** | 事件 ID。可以是 [ClassIsland 内置事件名称](reference#事件-id)，也可以是扩展的自定义 ID。 |
+| routedPath | `string` | **是** | 事件 ID。可以是 [ClassIsland 内置事件名称](https://github.com/Ansoukin/ClassFabric/wiki/dev/ipc/reference.md#事件-id)，也可以是扩展的自定义 ID。 |
 | handler | `Action \| Action<T>` | **是** | 事件处理程序 |
 
 例如下面的代码：
@@ -76,4 +76,4 @@ await client.Connect();
 
 ClassIsland 内置了一些事件，其 ID 包含在 IpcRoutedNotifyIds 类中的静态属性中，可以在事件 ID 参数中引用。
 
-您可以浏览[IPC 参考文章](reference#事件-id)来了解应用内置的事件 ID。
+您可以浏览[IPC 参考文章](https://github.com/Ansoukin/ClassFabric/wiki/dev/ipc/reference.md#事件-id)来了解应用内置的事件 ID。

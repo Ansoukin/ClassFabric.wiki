@@ -4,7 +4,7 @@
 
 ## 常见问题
 
-ClassIsland 的部分问题可以由用户自行解决。您可以查阅[常见问题](faq)来了解对应的解决方案。
+ClassIsland 的部分问题可以由用户自行解决。您可以查阅[常见问题](https://github.com/Ansoukin/ClassFabric/wiki/app/faq/faq.md)来了解对应的解决方案。
 
 除此以外，ClassIsland 目前还有以下已通过 Issue 反馈的已知问题。
 
@@ -19,4 +19,4 @@ ClassIsland 的部分问题可以由用户自行解决。您可以查阅[常见�
 
 ## 加入社区
 
-如果上述链接不能解决您的问题，您可以[在社区中求助](../../community/README)。在社区中求助时请遵守[社区规范](../../community/rules)，并在求助时[提供必要的信息](../../community/rules#提问-求助)，以便他人确认问题。
+如果上述链接不能解决您的问题，您可以[在社区中求助](https://github.com/Ansoukin/ClassFabric/wiki/community/README.md)。在社区中求助时请遵守[社区规范](https://github.com/Ansoukin/ClassFabric/wiki/community/rules.md)，并在求助时[提供必要的信息](https://github.com/Ansoukin/ClassFabric/wiki/community/rules.md#提问-求助)，以便他人确认问题。

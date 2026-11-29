@@ -1,1 +1,0 @@
-- © 2026 Ansoukin · ClassFabric 文档（迁移自本地 Dev Docs 文档工程，与 ClassIsland 上游文档同源校订）

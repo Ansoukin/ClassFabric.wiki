@@ -6,11 +6,11 @@
 
 ## 在开始之前
 
-我们需要在本地安装一个 ClassIsland 实例并编写好您的档案。您可以参考[这篇文档](../../app/profile/README)编写档案。
+我们需要在本地安装一个 ClassIsland 实例并编写好您的档案。您可以参考[这篇文档](https://github.com/Ansoukin/ClassFabric/wiki/app/profile/README.md)编写档案。
 
 **👉️按照指示[下载并安装 ClassIsland 本体](https://github.com/HelloWRC/ClassIsland?tab=readme-ov-file#%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)。**
 
-**👉️按照指示[编写档案](../../app/profile/README)。**
+**👉️按照指示[编写档案](https://github.com/Ansoukin/ClassFabric/wiki/app/profile/README.md)。**
 
 **👉️获取编写好的 ClassIsland 档案。**
 
@@ -25,11 +25,11 @@ ClassIsland 默认档案名称为 `Default.json`,您也可以使用您自定义�
 
 👉️将 `Default.json` 拖入 `Microsoft Edge` 浏览器
 
-![drag-default-json-to-edge](../image/tutorial-create-management-config/drag-default-json-to-edge.png)
+![drag-default-json-to-edge](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/drag-default-json-to-edge.png)
 
 👉️点击左上角的 `优质打印` 按钮
 
-![click-print-quality-button](../image/tutorial-create-management-config/click-print-quality-button.png)
+![click-print-quality-button](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/click-print-quality-button.png)
 
 ### 拆分出 TimeLayouts.json
 👉️在 `Microsoft Edge` 中，复制 `Default.json` 文件中的 `TimeLayouts` 部分。
@@ -98,18 +98,18 @@ ClassIsland 默认档案名称为 `Default.json`,您也可以使用您自定义�
 正确拆分截图：
 `classPlan.json`文件
 
-![classPlan](../image/tutorial-create-management-config/classPlan.png)
+![classPlan](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/classPlan.png)
 
 `Subjects.json`文件
 
-![Subjects](../image/tutorial-create-management-config/Subjects.png)
+![Subjects](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/Subjects.png)
 
 `TimeLayouts.json`文件
 
-![TimeLayouts](../image/tutorial-create-management-config/TimeLayouts.png)
+![TimeLayouts](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/management/image/tutorial-create-management-config/TimeLayouts.png)
 
 
 ## 结语
 
-🎉恭喜！您现在已经对拆分集控文件有了初步的认识。您可以进一步研究[集控文档](README#拉取档案)，来更深入地了解编写集控配置的方法。
+🎉恭喜！您现在已经对拆分集控文件有了初步的认识。您可以进一步研究[集控文档](https://github.com/Ansoukin/ClassFabric/wiki/management/tutorial-create-management-config/README.md#拉取档案)，来更深入地了解编写集控配置的方法。
 

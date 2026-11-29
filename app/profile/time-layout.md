@@ -4,7 +4,7 @@
 
 当使用了该时间表的课表启用时，会在主界面上显示所有的时间点，并根据当前时间展开显示当前的时间点。
 
-![时间点介绍](image/time-layout/时间点介绍.png)
+![时间点介绍](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/profile/image/time-layout/时间点介绍.png)
 
 时间点具有以下类型：
 
@@ -19,7 +19,7 @@
 
 ## 编辑时间表
 
-![编辑窗口](image/time-layout/编辑窗口.png)
+![编辑窗口](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/profile/image/time-layout/编辑窗口.png)
 
 我们来了解如何编辑时间表。
 
@@ -27,17 +27,17 @@
 
 点击【新建时间表】可以新建一个时间表。
 
-![新建按钮](image/time-layout/新建按钮.png)
+![新建按钮](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/profile/image/time-layout/新建按钮.png)
 
 ### 添加时间点
 
 点击工具栏中添加时间点的按钮可以直接添加对应类型的时间点。默认情况下，添加的时间点的开始时间会被设定为上午8时或在现有时间表的下方插入。如果选中了时间点，那么添加的时间点会被尝试插入到选中的时间点前方或后方，若所选时间点前方或后方均无空闲时间，则会添加失败。
 
-![添加时间点按钮](image/time-layout/添加时间点按钮.png)
+![添加时间点按钮](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/profile/image/time-layout/添加时间点按钮.png)
 
 新插入的上课类型时间点默认长 40 分钟，课间休息时间点默认长 10 分钟。您可以在[【档案编辑】](classisland://app/profile/) -【时间表】页面的左下角修改这个默认值。
 
-![默认时间点时长](image/time-layout/默认时间点时长.png)
+![默认时间点时长](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/profile/image/time-layout/默认时间点时长.png)
 
 ### 编辑时间点
 
@@ -53,16 +53,16 @@
 
 按照学校实际安排添加好时间点后，就完成了时间表编辑。
 
-对于【行动】时间点，请参阅[【自动化】](../automation)页面获取关于行动的相关操作教程。
+对于【行动】时间点，请参阅[【自动化】](https://github.com/Ansoukin/ClassFabric/wiki/app/automation.md)页面获取关于行动的相关操作教程。
 
 ### 查看时间表信息
 
 您可以通过【时间表信息】按钮查看并编辑时间表的基本信息，如名称（如下图），并可以为该时间表设置特定的提醒模式与课程显示模式。
 
-![时间表信息](image/time-layout/时间表信息.png)
+![时间表信息](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/profile/image/time-layout/时间表信息.png)
 
 ### 删除时间表
 
 点击工具栏中【删除时间表】按钮即可删除时间表。删除时间表时，时间表必须没有被任何课表使用，否则将无法删除。
 
-![删除时间表按钮](image/time-layout/删除时间表按钮.png)
+![删除时间表按钮](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/app/profile/image/time-layout/删除时间表按钮.png)

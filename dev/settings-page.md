@@ -106,7 +106,7 @@ public partial class ExampleSettingsPage : SettingsPageBase
 
 这些类别在设置界面上显示的位置如下示意图所示：
 
-![1722560691778](image/settings-page/1722560691778.png)
+![1722560691778](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/image/settings-page/1722560691778.png)
 
 ## 注册设置页面
 

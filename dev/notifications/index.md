@@ -3,15 +3,15 @@
 > [!NOTE] 本页面仍在编写中。
 
 > [!note]
-> 本文档已按 ClassFabric 2.2 校订（2026-09-30）：提醒提供方/渠道的图标参数在 CF 2.2 中为**字符串图标表达式**（`fluent(\uxxxx)` / `lucide(\uxxxx)` / `bitmap(uri)` 或单字符，见[图标表达式](../ui/iconexpr)），示例代码已同步更新。
+> 本文档已按 ClassFabric 2.2 校订（2026-09-30）：提醒提供方/渠道的图标参数在 CF 2.2 中为**字符串图标表达式**（`fluent(\uxxxx)` / `lucide(\uxxxx)` / `bitmap(uri)` 或单字符，见[图标表达式](https://github.com/Ansoukin/ClassFabric/wiki/dev/ui/iconexpr.md)），示例代码已同步更新。
 
 本文主要讲述如何注册提醒提供方、添加提醒设置界面和发送提醒。
 
 > [!NOTE]
-> 这篇文章主要讲述如何开发提醒。如果您只是要调整提醒设置的普通用户，请参考[这篇文章](../../app/notifications)。
+> 这篇文章主要讲述如何开发提醒。如果您只是要调整提醒设置的普通用户，请参考[这篇文章](https://github.com/Ansoukin/ClassFabric/wiki/app/notifications.md)。
 
 > [!note]
-> 本文档包含的内容基于提醒 V2 API。如果您正在开发基于提醒 V1 API（已弃用）的插件，请参阅文档[提醒（旧版）](../legacy/README)。
+> 本文档包含的内容基于提醒 V2 API。如果您正在开发基于提醒 V1 API（已弃用）的插件，请参阅文档[提醒（旧版）](https://github.com/Ansoukin/ClassFabric/wiki/dev/legacy/README.md)。
 
 <!-- ??? note "演示视频"
     <video src="../image/index/1724501396690.mp4" muted controls loop></video> -->
@@ -56,7 +56,7 @@ public class MyNotificationSettings : NotificationProviderBase {
 
 关于[`NotificationProviderInfo`](https://api.docs.classisland.tech/api/ClassIsland.Core.Attributes.NotificationProviderInfo.html)属性的更多信息可以查看文档[NotificationProviderInfo 类](https://api.docs.classisland.tech/api/ClassIsland.Core.Attributes.NotificationProviderInfo.html)。
 
-接着我们还需要在[插件初始化方法](../plugins/plugin-base#初始化方法)，或应用主机配置方法中添加以下代码，将这个提醒提供方注册到应用主机上。
+接着我们还需要在[插件初始化方法](https://github.com/Ansoukin/ClassFabric/wiki/dev/plugins/plugin-base.md#初始化方法)，或应用主机配置方法中添加以下代码，将这个提醒提供方注册到应用主机上。
 
 ```csharp
 services.AddNotificationProvider<MyNotificationProvider>();
@@ -64,24 +64,24 @@ services.AddNotificationProvider<MyNotificationProvider>();
 
 上面的代码将这个提醒提供方注册到了服务主机上，这样这个提醒提供方就会在应用启动时启动，并显示在【提醒】设置页面中。
 
-![提醒提供方](image/index/image.png)
+![提醒提供方](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/notifications/image/index/image.png)
 
 ## 显示提醒
 
-注册好提醒主机后，我们的提醒主机就可以发送提醒了。您可以通过订阅您感兴趣的事件（如[上课事件](../events#上课事件)、[下课事件](../events#下课事件)等），在合适的时机显示提醒。
+注册好提醒主机后，我们的提醒主机就可以发送提醒了。您可以通过订阅您感兴趣的事件（如[上课事件](https://github.com/Ansoukin/ClassFabric/wiki/dev/events.md#上课事件)、[下课事件](https://github.com/Ansoukin/ClassFabric/wiki/dev/events.md#下课事件)等），在合适的时机显示提醒。
 
 ### 组成
 
 一个提醒由以下部分组成：
 
 - **遮罩（Mask）**：提醒进入时显示的内容，使用主题色作为背景，一般用于吸引注意力和总结提醒内容。
-    ![1724556002501](image/index/1724556002501.png)
+    ![1724556002501](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/notifications/image/index/1724556002501.png)
 - **正文（Overlay）_（可选）_**：遮罩显示结束后，显示的提醒正文。如果没有正文内容则不会显示。
-![1724556005560](image/index/1724556005560.png)
+![1724556005560](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/notifications/image/index/1724556005560.png)
 
 ### 订阅事件
 
-我们以在下课时显示提醒为例，添加以下代码获取课程服务，并订阅[下课事件](../events#下课事件)：
+我们以在下课时显示提醒为例，添加以下代码获取课程服务，并订阅[下课事件](https://github.com/Ansoukin/ClassFabric/wiki/dev/events.md#下课事件)：
 
 ``` csharp title="Services/NotificationProviders/MyNotificationProvider.cs" hl_lines="7-18"
 / ...
@@ -107,7 +107,7 @@ public class MyNotificationSettings : NotificationProviderBase {
 }
 ```
 
-上面高亮的代码通过在构造函数中添加课程服务参数，获取了课程服务实例，并保存到`LessonsService`属性中备用。接着订阅了[下课事件](../events#下课事件)`OnBreakingTime`的事件处理程序`LessonsServiceOnOnBreakingTime`。当下课时，事件处理程序`LessonsServiceOnOnBreakingTime`中的代码就会被调用。
+上面高亮的代码通过在构造函数中添加课程服务参数，获取了课程服务实例，并保存到`LessonsService`属性中备用。接着订阅了[下课事件](https://github.com/Ansoukin/ClassFabric/wiki/dev/events.md#下课事件)`OnBreakingTime`的事件处理程序`LessonsServiceOnOnBreakingTime`。当下课时，事件处理程序`LessonsServiceOnOnBreakingTime`中的代码就会被调用。
 
 ### 提醒请求
 
@@ -118,7 +118,7 @@ public class MyNotificationSettings : NotificationProviderBase {
 | MaskContent | `NotificationContent` | **是** | 提醒遮罩内容，在提醒进入时显示。 |
 | OverlayContent | `NotificationContent?` | 否 | 提醒正文内容。 |
 
-其中 `MaskContent` 和 `OverlayContent` 属性类型是提醒内容[`NotificationContent`](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html)，指定了提醒对应部分的内容信息，比如显示内容、显示时长和朗读内容等。您可以自定义其中的内容，也可以直接使用应用提供的[提醒内容模板](notification-content#提醒内容模板)。
+其中 `MaskContent` 和 `OverlayContent` 属性类型是提醒内容[`NotificationContent`](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html)，指定了提醒对应部分的内容信息，比如显示内容、显示时长和朗读内容等。您可以自定义其中的内容，也可以直接使用应用提供的[提醒内容模板](https://github.com/Ansoukin/ClassFabric/wiki/dev/notifications/notification-content.md#提醒内容模板)。
 
 总地来说，提醒请求的结构和传输流程如下图所示：
 
@@ -158,13 +158,13 @@ public class MyNotificationSettings : NotificationProviderBase {
 }
 ```
 
-上面的代码会在收到下课提醒事件时发出一个提醒，其中提醒遮罩使用了 _双图标提醒遮罩模板_，文本内容为“Hello world!”；提醒正文使用了 _文本提醒正文模板_，文本内容为“测试提醒”。[`NotificationContent` 类](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html)中还包含了其它的提醒内容模板，您可以阅读文档[提醒内容模板](notification-content#提醒内容模板)了解更多。
+上面的代码会在收到下课提醒事件时发出一个提醒，其中提醒遮罩使用了 _双图标提醒遮罩模板_，文本内容为“Hello world!”；提醒正文使用了 _文本提醒正文模板_，文本内容为“测试提醒”。[`NotificationContent` 类](https://api.docs.classisland.tech/api/ClassIsland.Core.Models.Notification.NotificationContent.html)中还包含了其它的提醒内容模板，您可以阅读文档[提醒内容模板](https://github.com/Ansoukin/ClassFabric/wiki/dev/notifications/notification-content.md#提醒内容模板)了解更多。
 
 在下课时或在调试页面手动触发下课事件时，可以看到我们刚刚定义的提醒显示了：
 
-![刚刚在代码中定义的提醒遮罩](image/index/image-1.png)
+![刚刚在代码中定义的提醒遮罩](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/notifications/image/index/image-1.png)
 
-如果您想要更深入地自定义提醒各个部分显示的内容，可以阅读文档[提醒内容](notification-content)。
+如果您想要更深入地自定义提醒各个部分显示的内容，可以阅读文档[提醒内容](https://github.com/Ansoukin/ClassFabric/wiki/dev/notifications/notification-content.md)。
 
 🎉恭喜！您成功从代码显示了一条提醒！
 
@@ -172,7 +172,7 @@ public class MyNotificationSettings : NotificationProviderBase {
 
 一般情况下，提醒提供方会提供一些可以调节的设置选项，如下图：
 
-![提醒设置](image/index/image-2.png)
+![提醒设置](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/notifications/image/index/image-2.png)
 
 接下来我们会给我们的提醒提供方添加一个设置界面，并允许用户自定义提醒显示的内容。
 
@@ -287,7 +287,7 @@ public partial class MyNotificationProviderSettingsControl
 ```
 
 
-然后我们需要在[插件初始化方法](../plugins/plugin-base#初始化方法)中注册提醒提供方的调用中，指定第二个类型参数[`TNotificationProviderSettingsControl`](https://api.docs.classisland.tech/api/ClassIsland.Core.Extensions.Registry.NotificationProviderRegistryExtensions.html#%E7%B1%BB%E5%9E%8B%E5%8F%82%E6%95%B0-1)为我们刚刚创建的设置界面控件类型`MyNotificationProviderSettingsControl`。
+然后我们需要在[插件初始化方法](https://github.com/Ansoukin/ClassFabric/wiki/dev/plugins/plugin-base.md#初始化方法)中注册提醒提供方的调用中，指定第二个类型参数[`TNotificationProviderSettingsControl`](https://api.docs.classisland.tech/api/ClassIsland.Core.Extensions.Registry.NotificationProviderRegistryExtensions.html#%E7%B1%BB%E5%9E%8B%E5%8F%82%E6%95%B0-1)为我们刚刚创建的设置界面控件类型`MyNotificationProviderSettingsControl`。
 
 ```csharp hl_lines="1"
 services.AddNotificationProvider<MyNotificationProvider, MyNotificationProviderSettingsControl>();
@@ -295,14 +295,14 @@ services.AddNotificationProvider<MyNotificationProvider, MyNotificationProviderS
 
 完成上面步骤之后，打开提醒设置，可以看到提醒设置部分出现了我们在提醒设置控件中定义的文本框，同时在下课时也会在提醒正文中显示文本框中的内容。
 
-![包含自定义文本功能的提醒提供方](image/index/image-3.png)
+![包含自定义文本功能的提醒提供方](https://raw.githubusercontent.com/wiki/Ansoukin/ClassFabric/dev/notifications/image/index/image-3.png)
 
 ## ClassFabric 2.2 扩展
 
 CF 2.2 在提醒请求（`NotificationRequest`）上扩展了以下成员，插件可在发送提醒时直接利用：
 
 - **`MaskSession` / `OverlaySession`**：遮罩与正文的播放会话信息（`NotificationPlayingSessionInfo`）。
-- **`ChannelId`**：发送提醒的提醒渠道 ID（配合[提醒渠道](notification-channels)使用）。
+- **`ChannelId`**：发送提醒的提醒渠道 ID（配合[提醒渠道](https://github.com/Ansoukin/ClassFabric/wiki/dev/notifications/notification-channels.md)使用）。
 - **`Completed` 事件 / `CompletedToken`**：提醒显示完成时触发/取消令牌，可用于在提醒结束后执行后续动作（如收起自绘 Overlay、记录日志）。
 - **`Canceled` 事件 / `Cancel()`**：提醒被取消时触发；也可主动调用 `Cancel()` 取消当前提醒。
 - **`State` / `LeftProgress`**：提醒播放状态与剩余进度。
@@ -310,4 +310,4 @@ CF 2.2 在提醒请求（`NotificationRequest`）上扩展了以下成员，插�
 
 ## 进阶
 
-以上就是提醒提供方 API 的基本用法。您可以继续阅读文章[提醒内容](notification-content)来了解如何进一步自定义提醒显示的内容，也可以阅读文章[提醒进阶](advanced)来了解更深层次的提醒 API 用法。
+以上就是提醒提供方 API 的基本用法。您可以继续阅读文章[提醒内容](https://github.com/Ansoukin/ClassFabric/wiki/dev/notifications/notification-content.md)来了解如何进一步自定义提醒显示的内容，也可以阅读文章[提醒进阶](https://github.com/Ansoukin/ClassFabric/wiki/dev/notifications/advanced.md)来了解更深层次的提醒 API 用法。
